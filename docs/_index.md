@@ -33,35 +33,21 @@ All resources and functions have been tested with the following releases.
 ## Example Usage
 ### Username/Password Authentication
 
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime:
-config:
-    sdwan:password:
-        value: password
-    sdwan:url:
-        value: https://10.1.1.1
-    sdwan:username:
-        value: admin
-
+```bash
+pulumi config set sdwan:username admin
+pulumi config set --secret sdwan:password password
+pulumi config set sdwan:url https://10.1.1.1
 ```
 ### API Token Authentication
 
 Alternatively, you can use an API token for authentication:
 
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime:
-config:
-    sdwan:apiToken:
-        value: my-api-token
-    sdwan:url:
-        value: https://10.1.1.1
-
+```bash
+pulumi config set --secret sdwan:apiToken my-api-token
+pulumi config set sdwan:url https://10.1.1.1
 ```
 ## Configuration Reference
+### Optional
 
 - `apiToken` (String, Sensitive) API Token for the SD-WAN Manager. Can be used instead of username and password. This can also be set as the `SDWAN_API_TOKEN` environment variable.
 - `deployOnOutOfDate` (Boolean) When enabled, Pulumi will detect when a configuration group or policy group device is out of date during refresh and trigger a re-deploy on next apply. This can also be set as the `SDWAN_DEPLOY_ON_OUT_OF_DATE` environment variable. Defaults to `true`.
