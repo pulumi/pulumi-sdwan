@@ -530,6 +530,12 @@ namespace Pulumi.Sdwan
         /// <summary>
         /// Variable name
         /// </summary>
+        [Output("pppAuthenticationProtocolPapVariable")]
+        public Output<string?> PppAuthenticationProtocolPapVariable { get; private set; } = null!;
+
+        /// <summary>
+        /// Variable name
+        /// </summary>
         [Output("pppAuthenticationProtocolVariable")]
         public Output<string?> PppAuthenticationProtocolVariable { get; private set; } = null!;
 
@@ -974,6 +980,12 @@ namespace Pulumi.Sdwan
         /// </summary>
         [Output("tunnelInterfaceColorRestrict")]
         public Output<bool?> TunnelInterfaceColorRestrict { get; private set; } = null!;
+
+        /// <summary>
+        /// Variable name
+        /// </summary>
+        [Output("tunnelInterfaceColorRestrictVariable")]
+        public Output<string?> TunnelInterfaceColorRestrictVariable { get; private set; } = null!;
 
         /// <summary>
         /// Variable name
@@ -1668,6 +1680,12 @@ namespace Pulumi.Sdwan
         /// <summary>
         /// Variable name
         /// </summary>
+        [Input("pppAuthenticationProtocolPapVariable")]
+        public Input<string>? PppAuthenticationProtocolPapVariable { get; set; }
+
+        /// <summary>
+        /// Variable name
+        /// </summary>
         [Input("pppAuthenticationProtocolVariable")]
         public Input<string>? PppAuthenticationProtocolVariable { get; set; }
 
@@ -2112,6 +2130,12 @@ namespace Pulumi.Sdwan
         /// </summary>
         [Input("tunnelInterfaceColorRestrict")]
         public Input<bool>? TunnelInterfaceColorRestrict { get; set; }
+
+        /// <summary>
+        /// Variable name
+        /// </summary>
+        [Input("tunnelInterfaceColorRestrictVariable")]
+        public Input<string>? TunnelInterfaceColorRestrictVariable { get; set; }
 
         /// <summary>
         /// Variable name
@@ -2775,6 +2799,12 @@ namespace Pulumi.Sdwan
         /// <summary>
         /// Variable name
         /// </summary>
+        [Input("pppAuthenticationProtocolPapVariable")]
+        public Input<string>? PppAuthenticationProtocolPapVariable { get; set; }
+
+        /// <summary>
+        /// Variable name
+        /// </summary>
         [Input("pppAuthenticationProtocolVariable")]
         public Input<string>? PppAuthenticationProtocolVariable { get; set; }
 
@@ -3225,6 +3255,12 @@ namespace Pulumi.Sdwan
         /// </summary>
         [Input("tunnelInterfaceColorRestrict")]
         public Input<bool>? TunnelInterfaceColorRestrict { get; set; }
+
+        /// <summary>
+        /// Variable name
+        /// </summary>
+        [Input("tunnelInterfaceColorRestrictVariable")]
+        public Input<string>? TunnelInterfaceColorRestrictVariable { get; set; }
 
         /// <summary>
         /// Variable name

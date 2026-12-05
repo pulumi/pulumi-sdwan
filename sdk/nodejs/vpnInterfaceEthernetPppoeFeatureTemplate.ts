@@ -418,6 +418,10 @@ export class VpnInterfaceEthernetPppoeFeatureTemplate extends pulumi.CustomResou
     /**
      * Variable name
      */
+    declare public readonly pppAuthenticationProtocolPapVariable: pulumi.Output<string | undefined>;
+    /**
+     * Variable name
+     */
     declare public readonly pppAuthenticationProtocolVariable: pulumi.Output<string | undefined>;
     /**
      * Authenticate remote on incoming call only
@@ -728,6 +732,10 @@ export class VpnInterfaceEthernetPppoeFeatureTemplate extends pulumi.CustomResou
     /**
      * Variable name
      */
+    declare public readonly tunnelInterfaceColorRestrictVariable: pulumi.Output<string | undefined>;
+    /**
+     * Variable name
+     */
     declare public readonly tunnelInterfaceColorVariable: pulumi.Output<string | undefined>;
     /**
      * Allow Control Connection
@@ -959,6 +967,7 @@ export class VpnInterfaceEthernetPppoeFeatureTemplate extends pulumi.CustomResou
             resourceInputs["policers"] = state?.policers;
             resourceInputs["pppAuthenticationProtocol"] = state?.pppAuthenticationProtocol;
             resourceInputs["pppAuthenticationProtocolPap"] = state?.pppAuthenticationProtocolPap;
+            resourceInputs["pppAuthenticationProtocolPapVariable"] = state?.pppAuthenticationProtocolPapVariable;
             resourceInputs["pppAuthenticationProtocolVariable"] = state?.pppAuthenticationProtocolVariable;
             resourceInputs["pppAuthenticationType"] = state?.pppAuthenticationType;
             resourceInputs["pppMaximumPayload"] = state?.pppMaximumPayload;
@@ -1028,6 +1037,7 @@ export class VpnInterfaceEthernetPppoeFeatureTemplate extends pulumi.CustomResou
             resourceInputs["tunnelInterfaceClearDontFragmentVariable"] = state?.tunnelInterfaceClearDontFragmentVariable;
             resourceInputs["tunnelInterfaceColor"] = state?.tunnelInterfaceColor;
             resourceInputs["tunnelInterfaceColorRestrict"] = state?.tunnelInterfaceColorRestrict;
+            resourceInputs["tunnelInterfaceColorRestrictVariable"] = state?.tunnelInterfaceColorRestrictVariable;
             resourceInputs["tunnelInterfaceColorVariable"] = state?.tunnelInterfaceColorVariable;
             resourceInputs["tunnelInterfaceControlConnections"] = state?.tunnelInterfaceControlConnections;
             resourceInputs["tunnelInterfaceControlConnectionsVariable"] = state?.tunnelInterfaceControlConnectionsVariable;
@@ -1128,6 +1138,7 @@ export class VpnInterfaceEthernetPppoeFeatureTemplate extends pulumi.CustomResou
             resourceInputs["policers"] = args?.policers;
             resourceInputs["pppAuthenticationProtocol"] = args?.pppAuthenticationProtocol;
             resourceInputs["pppAuthenticationProtocolPap"] = args?.pppAuthenticationProtocolPap;
+            resourceInputs["pppAuthenticationProtocolPapVariable"] = args?.pppAuthenticationProtocolPapVariable;
             resourceInputs["pppAuthenticationProtocolVariable"] = args?.pppAuthenticationProtocolVariable;
             resourceInputs["pppAuthenticationType"] = args?.pppAuthenticationType;
             resourceInputs["pppMaximumPayload"] = args?.pppMaximumPayload;
@@ -1196,6 +1207,7 @@ export class VpnInterfaceEthernetPppoeFeatureTemplate extends pulumi.CustomResou
             resourceInputs["tunnelInterfaceClearDontFragmentVariable"] = args?.tunnelInterfaceClearDontFragmentVariable;
             resourceInputs["tunnelInterfaceColor"] = args?.tunnelInterfaceColor;
             resourceInputs["tunnelInterfaceColorRestrict"] = args?.tunnelInterfaceColorRestrict;
+            resourceInputs["tunnelInterfaceColorRestrictVariable"] = args?.tunnelInterfaceColorRestrictVariable;
             resourceInputs["tunnelInterfaceColorVariable"] = args?.tunnelInterfaceColorVariable;
             resourceInputs["tunnelInterfaceControlConnections"] = args?.tunnelInterfaceControlConnections;
             resourceInputs["tunnelInterfaceControlConnectionsVariable"] = args?.tunnelInterfaceControlConnectionsVariable;
@@ -1492,6 +1504,10 @@ export interface VpnInterfaceEthernetPppoeFeatureTemplateState {
      *   - Default value: `false`
      */
     pppAuthenticationProtocolPap?: pulumi.Input<boolean | undefined>;
+    /**
+     * Variable name
+     */
+    pppAuthenticationProtocolPapVariable?: pulumi.Input<string | undefined>;
     /**
      * Variable name
      */
@@ -1802,6 +1818,10 @@ export interface VpnInterfaceEthernetPppoeFeatureTemplateState {
      *   - Default value: `false`
      */
     tunnelInterfaceColorRestrict?: pulumi.Input<boolean | undefined>;
+    /**
+     * Variable name
+     */
+    tunnelInterfaceColorRestrictVariable?: pulumi.Input<string | undefined>;
     /**
      * Variable name
      */
@@ -2222,6 +2242,10 @@ export interface VpnInterfaceEthernetPppoeFeatureTemplateArgs {
     /**
      * Variable name
      */
+    pppAuthenticationProtocolPapVariable?: pulumi.Input<string | undefined>;
+    /**
+     * Variable name
+     */
     pppAuthenticationProtocolVariable?: pulumi.Input<string | undefined>;
     /**
      * Authenticate remote on incoming call only
@@ -2525,6 +2549,10 @@ export interface VpnInterfaceEthernetPppoeFeatureTemplateArgs {
      *   - Default value: `false`
      */
     tunnelInterfaceColorRestrict?: pulumi.Input<boolean | undefined>;
+    /**
+     * Variable name
+     */
+    tunnelInterfaceColorRestrictVariable?: pulumi.Input<string | undefined>;
     /**
      * Variable name
      */

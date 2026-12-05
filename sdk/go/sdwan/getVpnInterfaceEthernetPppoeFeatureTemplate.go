@@ -171,6 +171,8 @@ type LookupVpnInterfaceEthernetPppoeFeatureTemplateResult struct {
 	// PPP Authentication Protocol PAP
 	PppAuthenticationProtocolPap bool `pulumi:"pppAuthenticationProtocolPap"`
 	// Variable name
+	PppAuthenticationProtocolPapVariable string `pulumi:"pppAuthenticationProtocolPapVariable"`
+	// Variable name
 	PppAuthenticationProtocolVariable string `pulumi:"pppAuthenticationProtocolVariable"`
 	// Authenticate remote on incoming call only
 	PppAuthenticationType string `pulumi:"pppAuthenticationType"`
@@ -308,6 +310,8 @@ type LookupVpnInterfaceEthernetPppoeFeatureTemplateResult struct {
 	TunnelInterfaceColor string `pulumi:"tunnelInterfaceColor"`
 	// Restrict this TLOC behavior
 	TunnelInterfaceColorRestrict bool `pulumi:"tunnelInterfaceColorRestrict"`
+	// Variable name
+	TunnelInterfaceColorRestrictVariable string `pulumi:"tunnelInterfaceColorRestrictVariable"`
 	// Variable name
 	TunnelInterfaceColorVariable string `pulumi:"tunnelInterfaceColorVariable"`
 	// Allow Control Connection
@@ -731,6 +735,13 @@ func (o LookupVpnInterfaceEthernetPppoeFeatureTemplateResultOutput) PppAuthentic
 }
 
 // Variable name
+func (o LookupVpnInterfaceEthernetPppoeFeatureTemplateResultOutput) PppAuthenticationProtocolPapVariable() pulumi.StringOutput {
+	return o.ApplyT(func(v LookupVpnInterfaceEthernetPppoeFeatureTemplateResult) string {
+		return v.PppAuthenticationProtocolPapVariable
+	}).(pulumi.StringOutput)
+}
+
+// Variable name
 func (o LookupVpnInterfaceEthernetPppoeFeatureTemplateResultOutput) PppAuthenticationProtocolVariable() pulumi.StringOutput {
 	return o.ApplyT(func(v LookupVpnInterfaceEthernetPppoeFeatureTemplateResult) string {
 		return v.PppAuthenticationProtocolVariable
@@ -1137,6 +1148,13 @@ func (o LookupVpnInterfaceEthernetPppoeFeatureTemplateResultOutput) TunnelInterf
 	return o.ApplyT(func(v LookupVpnInterfaceEthernetPppoeFeatureTemplateResult) bool {
 		return v.TunnelInterfaceColorRestrict
 	}).(pulumi.BoolOutput)
+}
+
+// Variable name
+func (o LookupVpnInterfaceEthernetPppoeFeatureTemplateResultOutput) TunnelInterfaceColorRestrictVariable() pulumi.StringOutput {
+	return o.ApplyT(func(v LookupVpnInterfaceEthernetPppoeFeatureTemplateResult) string {
+		return v.TunnelInterfaceColorRestrictVariable
+	}).(pulumi.StringOutput)
 }
 
 // Variable name

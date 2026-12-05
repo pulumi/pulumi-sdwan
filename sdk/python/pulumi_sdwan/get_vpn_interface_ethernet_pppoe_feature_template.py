@@ -27,7 +27,7 @@ class GetVpnInterfaceEthernetPppoeFeatureTemplateResult:
     """
     A collection of values returned by getVpnInterfaceEthernetPppoeFeatureTemplate.
     """
-    def __init__(__self__, access_lists=None, bandwidth_downstream=None, bandwidth_downstream_variable=None, bandwidth_upstream=None, bandwidth_upstream_variable=None, chap_hostname=None, chap_hostname_variable=None, chap_ppp_auth_password=None, chap_ppp_auth_password_variable=None, core_region=None, core_region_variable=None, description=None, device_types=None, dialer_address_negotiated=None, dialer_address_negotiated_variable=None, dialer_pool_number=None, dialer_pool_number_variable=None, dialer_tcp_mss=None, dialer_tcp_mss_variable=None, enable_core_region=None, encap=None, encap_variable=None, ethernet_interface_name=None, ethernet_interface_name_variable=None, id=None, interface_description=None, interface_description_variable=None, ip_directed_broadcast=None, ip_directed_broadcast_variable=None, ip_mtu_for_dialer_interface=None, ip_mtu_for_dialer_interface_variable=None, name=None, nat=None, nat_block_icmp_error=None, nat_block_icmp_error_variable=None, nat_port_forwards=None, nat_refresh_mode=None, nat_refresh_mode_variable=None, nat_response_to_ping=None, nat_response_to_ping_variable=None, nat_tcp_timeout=None, nat_tcp_timeout_variable=None, nat_udp_timeout=None, nat_udp_timeout_variable=None, pap_password=None, pap_ppp_auth_password=None, pap_ppp_auth_password_variable=None, pap_username=None, pap_username_variable=None, per_tunnel_qos=None, per_tunnel_qos_aggregator=None, per_tunnel_qos_aggregator_variable=None, per_tunnel_qos_variable=None, policers=None, ppp_authentication_protocol=None, ppp_authentication_protocol_pap=None, ppp_authentication_protocol_variable=None, ppp_authentication_type=None, ppp_maximum_payload=None, ppp_maximum_payload_variable=None, qos_adaptive_bandwidth_downstream=None, qos_adaptive_bandwidth_downstream_variable=None, qos_adaptive_bandwidth_upstream=None, qos_adaptive_bandwidth_upstream_variable=None, qos_adaptive_max_downstream=None, qos_adaptive_max_downstream_variable=None, qos_adaptive_max_upstream=None, qos_adaptive_max_upstream_variable=None, qos_adaptive_min_downstream=None, qos_adaptive_min_downstream_variable=None, qos_adaptive_min_upstream=None, qos_adaptive_min_upstream_variable=None, qos_adaptive_period=None, qos_adaptive_period_variable=None, qos_map=None, qos_map_variable=None, qos_map_vpn=None, qos_map_vpn_variable=None, secondary_region=None, secondary_region_variable=None, service_provider_name=None, service_provider_name_variable=None, shaping_rate=None, shaping_rate_variable=None, shutdown=None, shutdown_variable=None, template_type=None, tloc_extension=None, tloc_extension_variable=None, tracker_variable=None, trackers=None, tunnel_interface_allow_all=None, tunnel_interface_allow_all_variable=None, tunnel_interface_allow_bgp=None, tunnel_interface_allow_bgp_variable=None, tunnel_interface_allow_dhcp=None, tunnel_interface_allow_dhcp_variable=None, tunnel_interface_allow_dns=None, tunnel_interface_allow_dns_variable=None, tunnel_interface_allow_https=None, tunnel_interface_allow_https_variable=None, tunnel_interface_allow_icmp=None, tunnel_interface_allow_icmp_variable=None, tunnel_interface_allow_netconf=None, tunnel_interface_allow_netconf_variable=None, tunnel_interface_allow_ntp=None, tunnel_interface_allow_ntp_variable=None, tunnel_interface_allow_ospf=None, tunnel_interface_allow_ospf_variable=None, tunnel_interface_allow_snmp=None, tunnel_interface_allow_snmp_variable=None, tunnel_interface_allow_ssh=None, tunnel_interface_allow_ssh_variable=None, tunnel_interface_allow_stun=None, tunnel_interface_allow_stun_variable=None, tunnel_interface_bind_loopback_tunnel=None, tunnel_interface_bind_loopback_tunnel_variable=None, tunnel_interface_border=None, tunnel_interface_border_variable=None, tunnel_interface_carrier=None, tunnel_interface_carrier_variable=None, tunnel_interface_clear_dont_fragment=None, tunnel_interface_clear_dont_fragment_variable=None, tunnel_interface_color=None, tunnel_interface_color_restrict=None, tunnel_interface_color_variable=None, tunnel_interface_control_connections=None, tunnel_interface_control_connections_variable=None, tunnel_interface_encapsulations=None, tunnel_interface_exclude_controller_group_list_variable=None, tunnel_interface_exclude_controller_group_lists=None, tunnel_interface_groups=None, tunnel_interface_groups_variable=None, tunnel_interface_hello_interval=None, tunnel_interface_hello_interval_variable=None, tunnel_interface_hello_tolerance=None, tunnel_interface_hello_tolerance_variable=None, tunnel_interface_last_resort_circuit=None, tunnel_interface_last_resort_circuit_variable=None, tunnel_interface_low_bandwidth_link=None, tunnel_interface_low_bandwidth_link_variable=None, tunnel_interface_max_control_connections=None, tunnel_interface_max_control_connections_variable=None, tunnel_interface_nat_refresh_interval=None, tunnel_interface_nat_refresh_interval_variable=None, tunnel_interface_network_broadcast=None, tunnel_interface_network_broadcast_variable=None, tunnel_interface_port_hop=None, tunnel_interface_port_hop_variable=None, tunnel_interface_tunnel_tcp_mss=None, tunnel_interface_tunnel_tcp_mss_variable=None, tunnel_interface_vbond_as_stun_server=None, tunnel_interface_vbond_as_stun_server_variable=None, tunnel_interface_vmanage_connection_preference=None, tunnel_interface_vmanage_connection_preference_variable=None, tunnel_qos_mode=None, tunnel_qos_mode_variable=None, unnumbered_loopback_interface=None, unnumbered_loopback_interface_variable=None, version=None, write_rule=None, write_rule_variable=None):
+    def __init__(__self__, access_lists=None, bandwidth_downstream=None, bandwidth_downstream_variable=None, bandwidth_upstream=None, bandwidth_upstream_variable=None, chap_hostname=None, chap_hostname_variable=None, chap_ppp_auth_password=None, chap_ppp_auth_password_variable=None, core_region=None, core_region_variable=None, description=None, device_types=None, dialer_address_negotiated=None, dialer_address_negotiated_variable=None, dialer_pool_number=None, dialer_pool_number_variable=None, dialer_tcp_mss=None, dialer_tcp_mss_variable=None, enable_core_region=None, encap=None, encap_variable=None, ethernet_interface_name=None, ethernet_interface_name_variable=None, id=None, interface_description=None, interface_description_variable=None, ip_directed_broadcast=None, ip_directed_broadcast_variable=None, ip_mtu_for_dialer_interface=None, ip_mtu_for_dialer_interface_variable=None, name=None, nat=None, nat_block_icmp_error=None, nat_block_icmp_error_variable=None, nat_port_forwards=None, nat_refresh_mode=None, nat_refresh_mode_variable=None, nat_response_to_ping=None, nat_response_to_ping_variable=None, nat_tcp_timeout=None, nat_tcp_timeout_variable=None, nat_udp_timeout=None, nat_udp_timeout_variable=None, pap_password=None, pap_ppp_auth_password=None, pap_ppp_auth_password_variable=None, pap_username=None, pap_username_variable=None, per_tunnel_qos=None, per_tunnel_qos_aggregator=None, per_tunnel_qos_aggregator_variable=None, per_tunnel_qos_variable=None, policers=None, ppp_authentication_protocol=None, ppp_authentication_protocol_pap=None, ppp_authentication_protocol_pap_variable=None, ppp_authentication_protocol_variable=None, ppp_authentication_type=None, ppp_maximum_payload=None, ppp_maximum_payload_variable=None, qos_adaptive_bandwidth_downstream=None, qos_adaptive_bandwidth_downstream_variable=None, qos_adaptive_bandwidth_upstream=None, qos_adaptive_bandwidth_upstream_variable=None, qos_adaptive_max_downstream=None, qos_adaptive_max_downstream_variable=None, qos_adaptive_max_upstream=None, qos_adaptive_max_upstream_variable=None, qos_adaptive_min_downstream=None, qos_adaptive_min_downstream_variable=None, qos_adaptive_min_upstream=None, qos_adaptive_min_upstream_variable=None, qos_adaptive_period=None, qos_adaptive_period_variable=None, qos_map=None, qos_map_variable=None, qos_map_vpn=None, qos_map_vpn_variable=None, secondary_region=None, secondary_region_variable=None, service_provider_name=None, service_provider_name_variable=None, shaping_rate=None, shaping_rate_variable=None, shutdown=None, shutdown_variable=None, template_type=None, tloc_extension=None, tloc_extension_variable=None, tracker_variable=None, trackers=None, tunnel_interface_allow_all=None, tunnel_interface_allow_all_variable=None, tunnel_interface_allow_bgp=None, tunnel_interface_allow_bgp_variable=None, tunnel_interface_allow_dhcp=None, tunnel_interface_allow_dhcp_variable=None, tunnel_interface_allow_dns=None, tunnel_interface_allow_dns_variable=None, tunnel_interface_allow_https=None, tunnel_interface_allow_https_variable=None, tunnel_interface_allow_icmp=None, tunnel_interface_allow_icmp_variable=None, tunnel_interface_allow_netconf=None, tunnel_interface_allow_netconf_variable=None, tunnel_interface_allow_ntp=None, tunnel_interface_allow_ntp_variable=None, tunnel_interface_allow_ospf=None, tunnel_interface_allow_ospf_variable=None, tunnel_interface_allow_snmp=None, tunnel_interface_allow_snmp_variable=None, tunnel_interface_allow_ssh=None, tunnel_interface_allow_ssh_variable=None, tunnel_interface_allow_stun=None, tunnel_interface_allow_stun_variable=None, tunnel_interface_bind_loopback_tunnel=None, tunnel_interface_bind_loopback_tunnel_variable=None, tunnel_interface_border=None, tunnel_interface_border_variable=None, tunnel_interface_carrier=None, tunnel_interface_carrier_variable=None, tunnel_interface_clear_dont_fragment=None, tunnel_interface_clear_dont_fragment_variable=None, tunnel_interface_color=None, tunnel_interface_color_restrict=None, tunnel_interface_color_restrict_variable=None, tunnel_interface_color_variable=None, tunnel_interface_control_connections=None, tunnel_interface_control_connections_variable=None, tunnel_interface_encapsulations=None, tunnel_interface_exclude_controller_group_list_variable=None, tunnel_interface_exclude_controller_group_lists=None, tunnel_interface_groups=None, tunnel_interface_groups_variable=None, tunnel_interface_hello_interval=None, tunnel_interface_hello_interval_variable=None, tunnel_interface_hello_tolerance=None, tunnel_interface_hello_tolerance_variable=None, tunnel_interface_last_resort_circuit=None, tunnel_interface_last_resort_circuit_variable=None, tunnel_interface_low_bandwidth_link=None, tunnel_interface_low_bandwidth_link_variable=None, tunnel_interface_max_control_connections=None, tunnel_interface_max_control_connections_variable=None, tunnel_interface_nat_refresh_interval=None, tunnel_interface_nat_refresh_interval_variable=None, tunnel_interface_network_broadcast=None, tunnel_interface_network_broadcast_variable=None, tunnel_interface_port_hop=None, tunnel_interface_port_hop_variable=None, tunnel_interface_tunnel_tcp_mss=None, tunnel_interface_tunnel_tcp_mss_variable=None, tunnel_interface_vbond_as_stun_server=None, tunnel_interface_vbond_as_stun_server_variable=None, tunnel_interface_vmanage_connection_preference=None, tunnel_interface_vmanage_connection_preference_variable=None, tunnel_qos_mode=None, tunnel_qos_mode_variable=None, unnumbered_loopback_interface=None, unnumbered_loopback_interface_variable=None, version=None, write_rule=None, write_rule_variable=None):
         if access_lists and not isinstance(access_lists, list):
             raise TypeError("Expected argument 'access_lists' to be a list")
         pulumi.set(__self__, "access_lists", access_lists)
@@ -196,6 +196,9 @@ class GetVpnInterfaceEthernetPppoeFeatureTemplateResult:
         if ppp_authentication_protocol_pap and not isinstance(ppp_authentication_protocol_pap, bool):
             raise TypeError("Expected argument 'ppp_authentication_protocol_pap' to be a bool")
         pulumi.set(__self__, "ppp_authentication_protocol_pap", ppp_authentication_protocol_pap)
+        if ppp_authentication_protocol_pap_variable and not isinstance(ppp_authentication_protocol_pap_variable, str):
+            raise TypeError("Expected argument 'ppp_authentication_protocol_pap_variable' to be a str")
+        pulumi.set(__self__, "ppp_authentication_protocol_pap_variable", ppp_authentication_protocol_pap_variable)
         if ppp_authentication_protocol_variable and not isinstance(ppp_authentication_protocol_variable, str):
             raise TypeError("Expected argument 'ppp_authentication_protocol_variable' to be a str")
         pulumi.set(__self__, "ppp_authentication_protocol_variable", ppp_authentication_protocol_variable)
@@ -403,6 +406,9 @@ class GetVpnInterfaceEthernetPppoeFeatureTemplateResult:
         if tunnel_interface_color_restrict and not isinstance(tunnel_interface_color_restrict, bool):
             raise TypeError("Expected argument 'tunnel_interface_color_restrict' to be a bool")
         pulumi.set(__self__, "tunnel_interface_color_restrict", tunnel_interface_color_restrict)
+        if tunnel_interface_color_restrict_variable and not isinstance(tunnel_interface_color_restrict_variable, str):
+            raise TypeError("Expected argument 'tunnel_interface_color_restrict_variable' to be a str")
+        pulumi.set(__self__, "tunnel_interface_color_restrict_variable", tunnel_interface_color_restrict_variable)
         if tunnel_interface_color_variable and not isinstance(tunnel_interface_color_variable, str):
             raise TypeError("Expected argument 'tunnel_interface_color_variable' to be a str")
         pulumi.set(__self__, "tunnel_interface_color_variable", tunnel_interface_color_variable)
@@ -964,6 +970,14 @@ class GetVpnInterfaceEthernetPppoeFeatureTemplateResult:
         return pulumi.get(self, "ppp_authentication_protocol_pap")
 
     @_builtins.property
+    @pulumi.getter(name="pppAuthenticationProtocolPapVariable")
+    def ppp_authentication_protocol_pap_variable(self) -> _builtins.str:
+        """
+        Variable name
+        """
+        return pulumi.get(self, "ppp_authentication_protocol_pap_variable")
+
+    @_builtins.property
     @pulumi.getter(name="pppAuthenticationProtocolVariable")
     def ppp_authentication_protocol_variable(self) -> _builtins.str:
         """
@@ -1516,6 +1530,14 @@ class GetVpnInterfaceEthernetPppoeFeatureTemplateResult:
         return pulumi.get(self, "tunnel_interface_color_restrict")
 
     @_builtins.property
+    @pulumi.getter(name="tunnelInterfaceColorRestrictVariable")
+    def tunnel_interface_color_restrict_variable(self) -> _builtins.str:
+        """
+        Variable name
+        """
+        return pulumi.get(self, "tunnel_interface_color_restrict_variable")
+
+    @_builtins.property
     @pulumi.getter(name="tunnelInterfaceColorVariable")
     def tunnel_interface_color_variable(self) -> _builtins.str:
         """
@@ -1874,6 +1896,7 @@ class AwaitableGetVpnInterfaceEthernetPppoeFeatureTemplateResult(GetVpnInterface
             policers=self.policers,
             ppp_authentication_protocol=self.ppp_authentication_protocol,
             ppp_authentication_protocol_pap=self.ppp_authentication_protocol_pap,
+            ppp_authentication_protocol_pap_variable=self.ppp_authentication_protocol_pap_variable,
             ppp_authentication_protocol_variable=self.ppp_authentication_protocol_variable,
             ppp_authentication_type=self.ppp_authentication_type,
             ppp_maximum_payload=self.ppp_maximum_payload,
@@ -1943,6 +1966,7 @@ class AwaitableGetVpnInterfaceEthernetPppoeFeatureTemplateResult(GetVpnInterface
             tunnel_interface_clear_dont_fragment_variable=self.tunnel_interface_clear_dont_fragment_variable,
             tunnel_interface_color=self.tunnel_interface_color,
             tunnel_interface_color_restrict=self.tunnel_interface_color_restrict,
+            tunnel_interface_color_restrict_variable=self.tunnel_interface_color_restrict_variable,
             tunnel_interface_color_variable=self.tunnel_interface_color_variable,
             tunnel_interface_control_connections=self.tunnel_interface_control_connections,
             tunnel_interface_control_connections_variable=self.tunnel_interface_control_connections_variable,
@@ -2064,6 +2088,7 @@ def get_vpn_interface_ethernet_pppoe_feature_template(id: Optional[_builtins.str
         policers=pulumi.get(__ret__, 'policers'),
         ppp_authentication_protocol=pulumi.get(__ret__, 'ppp_authentication_protocol'),
         ppp_authentication_protocol_pap=pulumi.get(__ret__, 'ppp_authentication_protocol_pap'),
+        ppp_authentication_protocol_pap_variable=pulumi.get(__ret__, 'ppp_authentication_protocol_pap_variable'),
         ppp_authentication_protocol_variable=pulumi.get(__ret__, 'ppp_authentication_protocol_variable'),
         ppp_authentication_type=pulumi.get(__ret__, 'ppp_authentication_type'),
         ppp_maximum_payload=pulumi.get(__ret__, 'ppp_maximum_payload'),
@@ -2133,6 +2158,7 @@ def get_vpn_interface_ethernet_pppoe_feature_template(id: Optional[_builtins.str
         tunnel_interface_clear_dont_fragment_variable=pulumi.get(__ret__, 'tunnel_interface_clear_dont_fragment_variable'),
         tunnel_interface_color=pulumi.get(__ret__, 'tunnel_interface_color'),
         tunnel_interface_color_restrict=pulumi.get(__ret__, 'tunnel_interface_color_restrict'),
+        tunnel_interface_color_restrict_variable=pulumi.get(__ret__, 'tunnel_interface_color_restrict_variable'),
         tunnel_interface_color_variable=pulumi.get(__ret__, 'tunnel_interface_color_variable'),
         tunnel_interface_control_connections=pulumi.get(__ret__, 'tunnel_interface_control_connections'),
         tunnel_interface_control_connections_variable=pulumi.get(__ret__, 'tunnel_interface_control_connections_variable'),
@@ -2251,6 +2277,7 @@ def get_vpn_interface_ethernet_pppoe_feature_template_output(id: pulumi.Input[Op
         policers=pulumi.get(__response__, 'policers'),
         ppp_authentication_protocol=pulumi.get(__response__, 'ppp_authentication_protocol'),
         ppp_authentication_protocol_pap=pulumi.get(__response__, 'ppp_authentication_protocol_pap'),
+        ppp_authentication_protocol_pap_variable=pulumi.get(__response__, 'ppp_authentication_protocol_pap_variable'),
         ppp_authentication_protocol_variable=pulumi.get(__response__, 'ppp_authentication_protocol_variable'),
         ppp_authentication_type=pulumi.get(__response__, 'ppp_authentication_type'),
         ppp_maximum_payload=pulumi.get(__response__, 'ppp_maximum_payload'),
@@ -2320,6 +2347,7 @@ def get_vpn_interface_ethernet_pppoe_feature_template_output(id: pulumi.Input[Op
         tunnel_interface_clear_dont_fragment_variable=pulumi.get(__response__, 'tunnel_interface_clear_dont_fragment_variable'),
         tunnel_interface_color=pulumi.get(__response__, 'tunnel_interface_color'),
         tunnel_interface_color_restrict=pulumi.get(__response__, 'tunnel_interface_color_restrict'),
+        tunnel_interface_color_restrict_variable=pulumi.get(__response__, 'tunnel_interface_color_restrict_variable'),
         tunnel_interface_color_variable=pulumi.get(__response__, 'tunnel_interface_color_variable'),
         tunnel_interface_control_connections=pulumi.get(__response__, 'tunnel_interface_control_connections'),
         tunnel_interface_control_connections_variable=pulumi.get(__response__, 'tunnel_interface_control_connections_variable'),

@@ -305,6 +305,8 @@ type VpnInterfaceEthernetPppoeFeatureTemplate struct {
 	//   - Default value: `false`
 	PppAuthenticationProtocolPap pulumi.BoolPtrOutput `pulumi:"pppAuthenticationProtocolPap"`
 	// Variable name
+	PppAuthenticationProtocolPapVariable pulumi.StringPtrOutput `pulumi:"pppAuthenticationProtocolPapVariable"`
+	// Variable name
 	PppAuthenticationProtocolVariable pulumi.StringPtrOutput `pulumi:"pppAuthenticationProtocolVariable"`
 	// Authenticate remote on incoming call only
 	//   - Choices: `callin`, `false`
@@ -476,6 +478,8 @@ type VpnInterfaceEthernetPppoeFeatureTemplate struct {
 	// Restrict this TLOC behavior
 	//   - Default value: `false`
 	TunnelInterfaceColorRestrict pulumi.BoolPtrOutput `pulumi:"tunnelInterfaceColorRestrict"`
+	// Variable name
+	TunnelInterfaceColorRestrictVariable pulumi.StringPtrOutput `pulumi:"tunnelInterfaceColorRestrictVariable"`
 	// Variable name
 	TunnelInterfaceColorVariable pulumi.StringPtrOutput `pulumi:"tunnelInterfaceColorVariable"`
 	// Allow Control Connection
@@ -753,6 +757,8 @@ type vpnInterfaceEthernetPppoeFeatureTemplateState struct {
 	//   - Default value: `false`
 	PppAuthenticationProtocolPap *bool `pulumi:"pppAuthenticationProtocolPap"`
 	// Variable name
+	PppAuthenticationProtocolPapVariable *string `pulumi:"pppAuthenticationProtocolPapVariable"`
+	// Variable name
 	PppAuthenticationProtocolVariable *string `pulumi:"pppAuthenticationProtocolVariable"`
 	// Authenticate remote on incoming call only
 	//   - Choices: `callin`, `false`
@@ -924,6 +930,8 @@ type vpnInterfaceEthernetPppoeFeatureTemplateState struct {
 	// Restrict this TLOC behavior
 	//   - Default value: `false`
 	TunnelInterfaceColorRestrict *bool `pulumi:"tunnelInterfaceColorRestrict"`
+	// Variable name
+	TunnelInterfaceColorRestrictVariable *string `pulumi:"tunnelInterfaceColorRestrictVariable"`
 	// Variable name
 	TunnelInterfaceColorVariable *string `pulumi:"tunnelInterfaceColorVariable"`
 	// Allow Control Connection
@@ -1155,6 +1163,8 @@ type VpnInterfaceEthernetPppoeFeatureTemplateState struct {
 	//   - Default value: `false`
 	PppAuthenticationProtocolPap pulumi.BoolPtrInput
 	// Variable name
+	PppAuthenticationProtocolPapVariable pulumi.StringPtrInput
+	// Variable name
 	PppAuthenticationProtocolVariable pulumi.StringPtrInput
 	// Authenticate remote on incoming call only
 	//   - Choices: `callin`, `false`
@@ -1326,6 +1336,8 @@ type VpnInterfaceEthernetPppoeFeatureTemplateState struct {
 	// Restrict this TLOC behavior
 	//   - Default value: `false`
 	TunnelInterfaceColorRestrict pulumi.BoolPtrInput
+	// Variable name
+	TunnelInterfaceColorRestrictVariable pulumi.StringPtrInput
 	// Variable name
 	TunnelInterfaceColorVariable pulumi.StringPtrInput
 	// Allow Control Connection
@@ -1567,6 +1579,8 @@ type vpnInterfaceEthernetPppoeFeatureTemplateArgs struct {
 	//   - Default value: `false`
 	PppAuthenticationProtocolPap *bool `pulumi:"pppAuthenticationProtocolPap"`
 	// Variable name
+	PppAuthenticationProtocolPapVariable *string `pulumi:"pppAuthenticationProtocolPapVariable"`
+	// Variable name
 	PppAuthenticationProtocolVariable *string `pulumi:"pppAuthenticationProtocolVariable"`
 	// Authenticate remote on incoming call only
 	//   - Choices: `callin`, `false`
@@ -1736,6 +1750,8 @@ type vpnInterfaceEthernetPppoeFeatureTemplateArgs struct {
 	// Restrict this TLOC behavior
 	//   - Default value: `false`
 	TunnelInterfaceColorRestrict *bool `pulumi:"tunnelInterfaceColorRestrict"`
+	// Variable name
+	TunnelInterfaceColorRestrictVariable *string `pulumi:"tunnelInterfaceColorRestrictVariable"`
 	// Variable name
 	TunnelInterfaceColorVariable *string `pulumi:"tunnelInterfaceColorVariable"`
 	// Allow Control Connection
@@ -1966,6 +1982,8 @@ type VpnInterfaceEthernetPppoeFeatureTemplateArgs struct {
 	//   - Default value: `false`
 	PppAuthenticationProtocolPap pulumi.BoolPtrInput
 	// Variable name
+	PppAuthenticationProtocolPapVariable pulumi.StringPtrInput
+	// Variable name
 	PppAuthenticationProtocolVariable pulumi.StringPtrInput
 	// Authenticate remote on incoming call only
 	//   - Choices: `callin`, `false`
@@ -2135,6 +2153,8 @@ type VpnInterfaceEthernetPppoeFeatureTemplateArgs struct {
 	// Restrict this TLOC behavior
 	//   - Default value: `false`
 	TunnelInterfaceColorRestrict pulumi.BoolPtrInput
+	// Variable name
+	TunnelInterfaceColorRestrictVariable pulumi.StringPtrInput
 	// Variable name
 	TunnelInterfaceColorVariable pulumi.StringPtrInput
 	// Allow Control Connection
@@ -2673,6 +2693,13 @@ func (o VpnInterfaceEthernetPppoeFeatureTemplateOutput) PppAuthenticationProtoco
 }
 
 // Variable name
+func (o VpnInterfaceEthernetPppoeFeatureTemplateOutput) PppAuthenticationProtocolPapVariable() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *VpnInterfaceEthernetPppoeFeatureTemplate) pulumi.StringPtrOutput {
+		return v.PppAuthenticationProtocolPapVariable
+	}).(pulumi.StringPtrOutput)
+}
+
+// Variable name
 func (o VpnInterfaceEthernetPppoeFeatureTemplateOutput) PppAuthenticationProtocolVariable() pulumi.StringPtrOutput {
 	return o.ApplyT(func(v *VpnInterfaceEthernetPppoeFeatureTemplate) pulumi.StringPtrOutput {
 		return v.PppAuthenticationProtocolVariable
@@ -3149,6 +3176,13 @@ func (o VpnInterfaceEthernetPppoeFeatureTemplateOutput) TunnelInterfaceColorRest
 	return o.ApplyT(func(v *VpnInterfaceEthernetPppoeFeatureTemplate) pulumi.BoolPtrOutput {
 		return v.TunnelInterfaceColorRestrict
 	}).(pulumi.BoolPtrOutput)
+}
+
+// Variable name
+func (o VpnInterfaceEthernetPppoeFeatureTemplateOutput) TunnelInterfaceColorRestrictVariable() pulumi.StringPtrOutput {
+	return o.ApplyT(func(v *VpnInterfaceEthernetPppoeFeatureTemplate) pulumi.StringPtrOutput {
+		return v.TunnelInterfaceColorRestrictVariable
+	}).(pulumi.StringPtrOutput)
 }
 
 // Variable name

@@ -1000,6 +1000,20 @@ public class VpnInterfaceEthernetPppoeFeatureTemplate extends com.pulumi.resourc
      * Variable name
      * 
      */
+    @Export(name="pppAuthenticationProtocolPapVariable", refs={String.class}, tree="[0]")
+    private Output</* @Nullable */ String> pppAuthenticationProtocolPapVariable;
+
+    /**
+     * @return Variable name
+     * 
+     */
+    public Output<Optional<String>> pppAuthenticationProtocolPapVariable() {
+        return Codegen.optional(this.pppAuthenticationProtocolPapVariable);
+    }
+    /**
+     * Variable name
+     * 
+     */
     @Export(name="pppAuthenticationProtocolVariable", refs={String.class}, tree="[0]")
     private Output</* @Nullable */ String> pppAuthenticationProtocolVariable;
 
@@ -2029,6 +2043,20 @@ public class VpnInterfaceEthernetPppoeFeatureTemplate extends com.pulumi.resourc
      */
     public Output<Optional<Boolean>> tunnelInterfaceColorRestrict() {
         return Codegen.optional(this.tunnelInterfaceColorRestrict);
+    }
+    /**
+     * Variable name
+     * 
+     */
+    @Export(name="tunnelInterfaceColorRestrictVariable", refs={String.class}, tree="[0]")
+    private Output</* @Nullable */ String> tunnelInterfaceColorRestrictVariable;
+
+    /**
+     * @return Variable name
+     * 
+     */
+    public Output<Optional<String>> tunnelInterfaceColorRestrictVariable() {
+        return Codegen.optional(this.tunnelInterfaceColorRestrictVariable);
     }
     /**
      * Variable name

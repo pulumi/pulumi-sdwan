@@ -76,6 +76,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplateArgs:
                  policers: pulumi.Input[Optional[Sequence[pulumi.Input['VpnInterfaceEthernetPppoeFeatureTemplatePolicerArgs']]]] = None,
                  ppp_authentication_protocol: pulumi.Input[Optional[_builtins.str]] = None,
                  ppp_authentication_protocol_pap: pulumi.Input[Optional[_builtins.bool]] = None,
+                 ppp_authentication_protocol_pap_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  ppp_authentication_protocol_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  ppp_authentication_type: pulumi.Input[Optional[_builtins.str]] = None,
                  ppp_maximum_payload: pulumi.Input[Optional[_builtins.int]] = None,
@@ -144,6 +145,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplateArgs:
                  tunnel_interface_clear_dont_fragment_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  tunnel_interface_color: pulumi.Input[Optional[_builtins.str]] = None,
                  tunnel_interface_color_restrict: pulumi.Input[Optional[_builtins.bool]] = None,
+                 tunnel_interface_color_restrict_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  tunnel_interface_color_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  tunnel_interface_control_connections: pulumi.Input[Optional[_builtins.bool]] = None,
                  tunnel_interface_control_connections_variable: pulumi.Input[Optional[_builtins.str]] = None,
@@ -264,6 +266,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplateArgs:
                  - Choices: `chap`, `pap`
         :param pulumi.Input[_builtins.bool] ppp_authentication_protocol_pap: PPP Authentication Protocol PAP
                  - Default value: `false`
+        :param pulumi.Input[_builtins.str] ppp_authentication_protocol_pap_variable: Variable name
         :param pulumi.Input[_builtins.str] ppp_authentication_protocol_variable: Variable name
         :param pulumi.Input[_builtins.str] ppp_authentication_type: Authenticate remote on incoming call only
                  - Choices: `callin`, `false`
@@ -366,6 +369,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplateArgs:
                  - Default value: `default`
         :param pulumi.Input[_builtins.bool] tunnel_interface_color_restrict: Restrict this TLOC behavior
                  - Default value: `false`
+        :param pulumi.Input[_builtins.str] tunnel_interface_color_restrict_variable: Variable name
         :param pulumi.Input[_builtins.str] tunnel_interface_color_variable: Variable name
         :param pulumi.Input[_builtins.bool] tunnel_interface_control_connections: Allow Control Connection
                  - Default value: `true`
@@ -528,6 +532,8 @@ class VpnInterfaceEthernetPppoeFeatureTemplateArgs:
             pulumi.set(__self__, "ppp_authentication_protocol", ppp_authentication_protocol)
         if ppp_authentication_protocol_pap is not None:
             pulumi.set(__self__, "ppp_authentication_protocol_pap", ppp_authentication_protocol_pap)
+        if ppp_authentication_protocol_pap_variable is not None:
+            pulumi.set(__self__, "ppp_authentication_protocol_pap_variable", ppp_authentication_protocol_pap_variable)
         if ppp_authentication_protocol_variable is not None:
             pulumi.set(__self__, "ppp_authentication_protocol_variable", ppp_authentication_protocol_variable)
         if ppp_authentication_type is not None:
@@ -664,6 +670,8 @@ class VpnInterfaceEthernetPppoeFeatureTemplateArgs:
             pulumi.set(__self__, "tunnel_interface_color", tunnel_interface_color)
         if tunnel_interface_color_restrict is not None:
             pulumi.set(__self__, "tunnel_interface_color_restrict", tunnel_interface_color_restrict)
+        if tunnel_interface_color_restrict_variable is not None:
+            pulumi.set(__self__, "tunnel_interface_color_restrict_variable", tunnel_interface_color_restrict_variable)
         if tunnel_interface_color_variable is not None:
             pulumi.set(__self__, "tunnel_interface_color_variable", tunnel_interface_color_variable)
         if tunnel_interface_control_connections is not None:
@@ -1422,6 +1430,18 @@ class VpnInterfaceEthernetPppoeFeatureTemplateArgs:
     @ppp_authentication_protocol_pap.setter
     def ppp_authentication_protocol_pap(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "ppp_authentication_protocol_pap", value)
+
+    @_builtins.property
+    @pulumi.getter(name="pppAuthenticationProtocolPapVariable")
+    def ppp_authentication_protocol_pap_variable(self) -> pulumi.Input[Optional[_builtins.str]]:
+        """
+        Variable name
+        """
+        return pulumi.get(self, "ppp_authentication_protocol_pap_variable")
+
+    @ppp_authentication_protocol_pap_variable.setter
+    def ppp_authentication_protocol_pap_variable(self, value: pulumi.Input[Optional[_builtins.str]]):
+        pulumi.set(self, "ppp_authentication_protocol_pap_variable", value)
 
     @_builtins.property
     @pulumi.getter(name="pppAuthenticationProtocolVariable")
@@ -2274,6 +2294,18 @@ class VpnInterfaceEthernetPppoeFeatureTemplateArgs:
         pulumi.set(self, "tunnel_interface_color_restrict", value)
 
     @_builtins.property
+    @pulumi.getter(name="tunnelInterfaceColorRestrictVariable")
+    def tunnel_interface_color_restrict_variable(self) -> pulumi.Input[Optional[_builtins.str]]:
+        """
+        Variable name
+        """
+        return pulumi.get(self, "tunnel_interface_color_restrict_variable")
+
+    @tunnel_interface_color_restrict_variable.setter
+    def tunnel_interface_color_restrict_variable(self, value: pulumi.Input[Optional[_builtins.str]]):
+        pulumi.set(self, "tunnel_interface_color_restrict_variable", value)
+
+    @_builtins.property
     @pulumi.getter(name="tunnelInterfaceColorVariable")
     def tunnel_interface_color_variable(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
@@ -2781,6 +2813,7 @@ class _VpnInterfaceEthernetPppoeFeatureTemplateState:
                  policers: pulumi.Input[Optional[Sequence[pulumi.Input['VpnInterfaceEthernetPppoeFeatureTemplatePolicerArgs']]]] = None,
                  ppp_authentication_protocol: pulumi.Input[Optional[_builtins.str]] = None,
                  ppp_authentication_protocol_pap: pulumi.Input[Optional[_builtins.bool]] = None,
+                 ppp_authentication_protocol_pap_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  ppp_authentication_protocol_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  ppp_authentication_type: pulumi.Input[Optional[_builtins.str]] = None,
                  ppp_maximum_payload: pulumi.Input[Optional[_builtins.int]] = None,
@@ -2850,6 +2883,7 @@ class _VpnInterfaceEthernetPppoeFeatureTemplateState:
                  tunnel_interface_clear_dont_fragment_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  tunnel_interface_color: pulumi.Input[Optional[_builtins.str]] = None,
                  tunnel_interface_color_restrict: pulumi.Input[Optional[_builtins.bool]] = None,
+                 tunnel_interface_color_restrict_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  tunnel_interface_color_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  tunnel_interface_control_connections: pulumi.Input[Optional[_builtins.bool]] = None,
                  tunnel_interface_control_connections_variable: pulumi.Input[Optional[_builtins.str]] = None,
@@ -2971,6 +3005,7 @@ class _VpnInterfaceEthernetPppoeFeatureTemplateState:
                  - Choices: `chap`, `pap`
         :param pulumi.Input[_builtins.bool] ppp_authentication_protocol_pap: PPP Authentication Protocol PAP
                  - Default value: `false`
+        :param pulumi.Input[_builtins.str] ppp_authentication_protocol_pap_variable: Variable name
         :param pulumi.Input[_builtins.str] ppp_authentication_protocol_variable: Variable name
         :param pulumi.Input[_builtins.str] ppp_authentication_type: Authenticate remote on incoming call only
                  - Choices: `callin`, `false`
@@ -3074,6 +3109,7 @@ class _VpnInterfaceEthernetPppoeFeatureTemplateState:
                  - Default value: `default`
         :param pulumi.Input[_builtins.bool] tunnel_interface_color_restrict: Restrict this TLOC behavior
                  - Default value: `false`
+        :param pulumi.Input[_builtins.str] tunnel_interface_color_restrict_variable: Variable name
         :param pulumi.Input[_builtins.str] tunnel_interface_color_variable: Variable name
         :param pulumi.Input[_builtins.bool] tunnel_interface_control_connections: Allow Control Connection
                  - Default value: `true`
@@ -3239,6 +3275,8 @@ class _VpnInterfaceEthernetPppoeFeatureTemplateState:
             pulumi.set(__self__, "ppp_authentication_protocol", ppp_authentication_protocol)
         if ppp_authentication_protocol_pap is not None:
             pulumi.set(__self__, "ppp_authentication_protocol_pap", ppp_authentication_protocol_pap)
+        if ppp_authentication_protocol_pap_variable is not None:
+            pulumi.set(__self__, "ppp_authentication_protocol_pap_variable", ppp_authentication_protocol_pap_variable)
         if ppp_authentication_protocol_variable is not None:
             pulumi.set(__self__, "ppp_authentication_protocol_variable", ppp_authentication_protocol_variable)
         if ppp_authentication_type is not None:
@@ -3377,6 +3415,8 @@ class _VpnInterfaceEthernetPppoeFeatureTemplateState:
             pulumi.set(__self__, "tunnel_interface_color", tunnel_interface_color)
         if tunnel_interface_color_restrict is not None:
             pulumi.set(__self__, "tunnel_interface_color_restrict", tunnel_interface_color_restrict)
+        if tunnel_interface_color_restrict_variable is not None:
+            pulumi.set(__self__, "tunnel_interface_color_restrict_variable", tunnel_interface_color_restrict_variable)
         if tunnel_interface_color_variable is not None:
             pulumi.set(__self__, "tunnel_interface_color_variable", tunnel_interface_color_variable)
         if tunnel_interface_control_connections is not None:
@@ -4137,6 +4177,18 @@ class _VpnInterfaceEthernetPppoeFeatureTemplateState:
     @ppp_authentication_protocol_pap.setter
     def ppp_authentication_protocol_pap(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "ppp_authentication_protocol_pap", value)
+
+    @_builtins.property
+    @pulumi.getter(name="pppAuthenticationProtocolPapVariable")
+    def ppp_authentication_protocol_pap_variable(self) -> pulumi.Input[Optional[_builtins.str]]:
+        """
+        Variable name
+        """
+        return pulumi.get(self, "ppp_authentication_protocol_pap_variable")
+
+    @ppp_authentication_protocol_pap_variable.setter
+    def ppp_authentication_protocol_pap_variable(self, value: pulumi.Input[Optional[_builtins.str]]):
+        pulumi.set(self, "ppp_authentication_protocol_pap_variable", value)
 
     @_builtins.property
     @pulumi.getter(name="pppAuthenticationProtocolVariable")
@@ -5001,6 +5053,18 @@ class _VpnInterfaceEthernetPppoeFeatureTemplateState:
         pulumi.set(self, "tunnel_interface_color_restrict", value)
 
     @_builtins.property
+    @pulumi.getter(name="tunnelInterfaceColorRestrictVariable")
+    def tunnel_interface_color_restrict_variable(self) -> pulumi.Input[Optional[_builtins.str]]:
+        """
+        Variable name
+        """
+        return pulumi.get(self, "tunnel_interface_color_restrict_variable")
+
+    @tunnel_interface_color_restrict_variable.setter
+    def tunnel_interface_color_restrict_variable(self, value: pulumi.Input[Optional[_builtins.str]]):
+        pulumi.set(self, "tunnel_interface_color_restrict_variable", value)
+
+    @_builtins.property
     @pulumi.getter(name="tunnelInterfaceColorVariable")
     def tunnel_interface_color_variable(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
@@ -5523,6 +5587,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
                  policers: pulumi.Input[Optional[Sequence[pulumi.Input[Union['VpnInterfaceEthernetPppoeFeatureTemplatePolicerArgs', 'VpnInterfaceEthernetPppoeFeatureTemplatePolicerArgsDict', 'outputs.VpnInterfaceEthernetPppoeFeatureTemplatePolicer']]]]] = None,
                  ppp_authentication_protocol: pulumi.Input[Optional[_builtins.str]] = None,
                  ppp_authentication_protocol_pap: pulumi.Input[Optional[_builtins.bool]] = None,
+                 ppp_authentication_protocol_pap_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  ppp_authentication_protocol_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  ppp_authentication_type: pulumi.Input[Optional[_builtins.str]] = None,
                  ppp_maximum_payload: pulumi.Input[Optional[_builtins.int]] = None,
@@ -5591,6 +5656,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
                  tunnel_interface_clear_dont_fragment_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  tunnel_interface_color: pulumi.Input[Optional[_builtins.str]] = None,
                  tunnel_interface_color_restrict: pulumi.Input[Optional[_builtins.bool]] = None,
+                 tunnel_interface_color_restrict_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  tunnel_interface_color_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  tunnel_interface_control_connections: pulumi.Input[Optional[_builtins.bool]] = None,
                  tunnel_interface_control_connections_variable: pulumi.Input[Optional[_builtins.str]] = None,
@@ -5835,6 +5901,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
                  - Choices: `chap`, `pap`
         :param pulumi.Input[_builtins.bool] ppp_authentication_protocol_pap: PPP Authentication Protocol PAP
                  - Default value: `false`
+        :param pulumi.Input[_builtins.str] ppp_authentication_protocol_pap_variable: Variable name
         :param pulumi.Input[_builtins.str] ppp_authentication_protocol_variable: Variable name
         :param pulumi.Input[_builtins.str] ppp_authentication_type: Authenticate remote on incoming call only
                  - Choices: `callin`, `false`
@@ -5937,6 +6004,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
                  - Default value: `default`
         :param pulumi.Input[_builtins.bool] tunnel_interface_color_restrict: Restrict this TLOC behavior
                  - Default value: `false`
+        :param pulumi.Input[_builtins.str] tunnel_interface_color_restrict_variable: Variable name
         :param pulumi.Input[_builtins.str] tunnel_interface_color_variable: Variable name
         :param pulumi.Input[_builtins.bool] tunnel_interface_control_connections: Allow Control Connection
                  - Default value: `true`
@@ -6191,6 +6259,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
                  policers: pulumi.Input[Optional[Sequence[pulumi.Input[Union['VpnInterfaceEthernetPppoeFeatureTemplatePolicerArgs', 'VpnInterfaceEthernetPppoeFeatureTemplatePolicerArgsDict', 'outputs.VpnInterfaceEthernetPppoeFeatureTemplatePolicer']]]]] = None,
                  ppp_authentication_protocol: pulumi.Input[Optional[_builtins.str]] = None,
                  ppp_authentication_protocol_pap: pulumi.Input[Optional[_builtins.bool]] = None,
+                 ppp_authentication_protocol_pap_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  ppp_authentication_protocol_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  ppp_authentication_type: pulumi.Input[Optional[_builtins.str]] = None,
                  ppp_maximum_payload: pulumi.Input[Optional[_builtins.int]] = None,
@@ -6259,6 +6328,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
                  tunnel_interface_clear_dont_fragment_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  tunnel_interface_color: pulumi.Input[Optional[_builtins.str]] = None,
                  tunnel_interface_color_restrict: pulumi.Input[Optional[_builtins.bool]] = None,
+                 tunnel_interface_color_restrict_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  tunnel_interface_color_variable: pulumi.Input[Optional[_builtins.str]] = None,
                  tunnel_interface_control_connections: pulumi.Input[Optional[_builtins.bool]] = None,
                  tunnel_interface_control_connections_variable: pulumi.Input[Optional[_builtins.str]] = None,
@@ -6363,6 +6433,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
             __props__.__dict__["policers"] = policers
             __props__.__dict__["ppp_authentication_protocol"] = ppp_authentication_protocol
             __props__.__dict__["ppp_authentication_protocol_pap"] = ppp_authentication_protocol_pap
+            __props__.__dict__["ppp_authentication_protocol_pap_variable"] = ppp_authentication_protocol_pap_variable
             __props__.__dict__["ppp_authentication_protocol_variable"] = ppp_authentication_protocol_variable
             __props__.__dict__["ppp_authentication_type"] = ppp_authentication_type
             __props__.__dict__["ppp_maximum_payload"] = ppp_maximum_payload
@@ -6431,6 +6502,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
             __props__.__dict__["tunnel_interface_clear_dont_fragment_variable"] = tunnel_interface_clear_dont_fragment_variable
             __props__.__dict__["tunnel_interface_color"] = tunnel_interface_color
             __props__.__dict__["tunnel_interface_color_restrict"] = tunnel_interface_color_restrict
+            __props__.__dict__["tunnel_interface_color_restrict_variable"] = tunnel_interface_color_restrict_variable
             __props__.__dict__["tunnel_interface_color_variable"] = tunnel_interface_color_variable
             __props__.__dict__["tunnel_interface_control_connections"] = tunnel_interface_control_connections
             __props__.__dict__["tunnel_interface_control_connections_variable"] = tunnel_interface_control_connections_variable
@@ -6536,6 +6608,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
             policers: pulumi.Input[Optional[Sequence[pulumi.Input[Union['VpnInterfaceEthernetPppoeFeatureTemplatePolicerArgs', 'VpnInterfaceEthernetPppoeFeatureTemplatePolicerArgsDict', 'outputs.VpnInterfaceEthernetPppoeFeatureTemplatePolicer']]]]] = None,
             ppp_authentication_protocol: pulumi.Input[Optional[_builtins.str]] = None,
             ppp_authentication_protocol_pap: pulumi.Input[Optional[_builtins.bool]] = None,
+            ppp_authentication_protocol_pap_variable: pulumi.Input[Optional[_builtins.str]] = None,
             ppp_authentication_protocol_variable: pulumi.Input[Optional[_builtins.str]] = None,
             ppp_authentication_type: pulumi.Input[Optional[_builtins.str]] = None,
             ppp_maximum_payload: pulumi.Input[Optional[_builtins.int]] = None,
@@ -6605,6 +6678,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
             tunnel_interface_clear_dont_fragment_variable: pulumi.Input[Optional[_builtins.str]] = None,
             tunnel_interface_color: pulumi.Input[Optional[_builtins.str]] = None,
             tunnel_interface_color_restrict: pulumi.Input[Optional[_builtins.bool]] = None,
+            tunnel_interface_color_restrict_variable: pulumi.Input[Optional[_builtins.str]] = None,
             tunnel_interface_color_variable: pulumi.Input[Optional[_builtins.str]] = None,
             tunnel_interface_control_connections: pulumi.Input[Optional[_builtins.bool]] = None,
             tunnel_interface_control_connections_variable: pulumi.Input[Optional[_builtins.str]] = None,
@@ -6730,6 +6804,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
                  - Choices: `chap`, `pap`
         :param pulumi.Input[_builtins.bool] ppp_authentication_protocol_pap: PPP Authentication Protocol PAP
                  - Default value: `false`
+        :param pulumi.Input[_builtins.str] ppp_authentication_protocol_pap_variable: Variable name
         :param pulumi.Input[_builtins.str] ppp_authentication_protocol_variable: Variable name
         :param pulumi.Input[_builtins.str] ppp_authentication_type: Authenticate remote on incoming call only
                  - Choices: `callin`, `false`
@@ -6833,6 +6908,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
                  - Default value: `default`
         :param pulumi.Input[_builtins.bool] tunnel_interface_color_restrict: Restrict this TLOC behavior
                  - Default value: `false`
+        :param pulumi.Input[_builtins.str] tunnel_interface_color_restrict_variable: Variable name
         :param pulumi.Input[_builtins.str] tunnel_interface_color_variable: Variable name
         :param pulumi.Input[_builtins.bool] tunnel_interface_control_connections: Allow Control Connection
                  - Default value: `true`
@@ -6947,6 +7023,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
         __props__.__dict__["policers"] = policers
         __props__.__dict__["ppp_authentication_protocol"] = ppp_authentication_protocol
         __props__.__dict__["ppp_authentication_protocol_pap"] = ppp_authentication_protocol_pap
+        __props__.__dict__["ppp_authentication_protocol_pap_variable"] = ppp_authentication_protocol_pap_variable
         __props__.__dict__["ppp_authentication_protocol_variable"] = ppp_authentication_protocol_variable
         __props__.__dict__["ppp_authentication_type"] = ppp_authentication_type
         __props__.__dict__["ppp_maximum_payload"] = ppp_maximum_payload
@@ -7016,6 +7093,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
         __props__.__dict__["tunnel_interface_clear_dont_fragment_variable"] = tunnel_interface_clear_dont_fragment_variable
         __props__.__dict__["tunnel_interface_color"] = tunnel_interface_color
         __props__.__dict__["tunnel_interface_color_restrict"] = tunnel_interface_color_restrict
+        __props__.__dict__["tunnel_interface_color_restrict_variable"] = tunnel_interface_color_restrict_variable
         __props__.__dict__["tunnel_interface_color_variable"] = tunnel_interface_color_variable
         __props__.__dict__["tunnel_interface_control_connections"] = tunnel_interface_control_connections
         __props__.__dict__["tunnel_interface_control_connections_variable"] = tunnel_interface_control_connections_variable
@@ -7113,6 +7191,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
             policers: pulumi.Input[Optional[Sequence[pulumi.Input[Union['VpnInterfaceEthernetPppoeFeatureTemplatePolicerArgs', 'VpnInterfaceEthernetPppoeFeatureTemplatePolicerArgsDict', 'outputs.VpnInterfaceEthernetPppoeFeatureTemplatePolicer']]]]] = None,
             ppp_authentication_protocol: pulumi.Input[Optional[_builtins.str]] = None,
             ppp_authentication_protocol_pap: pulumi.Input[Optional[_builtins.bool]] = None,
+            ppp_authentication_protocol_pap_variable: pulumi.Input[Optional[_builtins.str]] = None,
             ppp_authentication_protocol_variable: pulumi.Input[Optional[_builtins.str]] = None,
             ppp_authentication_type: pulumi.Input[Optional[_builtins.str]] = None,
             ppp_maximum_payload: pulumi.Input[Optional[_builtins.int]] = None,
@@ -7182,6 +7261,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
             tunnel_interface_clear_dont_fragment_variable: pulumi.Input[Optional[_builtins.str]] = None,
             tunnel_interface_color: pulumi.Input[Optional[_builtins.str]] = None,
             tunnel_interface_color_restrict: pulumi.Input[Optional[_builtins.bool]] = None,
+            tunnel_interface_color_restrict_variable: pulumi.Input[Optional[_builtins.str]] = None,
             tunnel_interface_color_variable: pulumi.Input[Optional[_builtins.str]] = None,
             tunnel_interface_control_connections: pulumi.Input[Optional[_builtins.bool]] = None,
             tunnel_interface_control_connections_variable: pulumi.Input[Optional[_builtins.str]] = None,
@@ -7275,6 +7355,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
         __props__["policers"] = policers
         __props__["pppAuthenticationProtocol"] = ppp_authentication_protocol
         __props__["pppAuthenticationProtocolPap"] = ppp_authentication_protocol_pap
+        __props__["pppAuthenticationProtocolPapVariable"] = ppp_authentication_protocol_pap_variable
         __props__["pppAuthenticationProtocolVariable"] = ppp_authentication_protocol_variable
         __props__["pppAuthenticationType"] = ppp_authentication_type
         __props__["pppMaximumPayload"] = ppp_maximum_payload
@@ -7344,6 +7425,7 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
         __props__["tunnelInterfaceClearDontFragmentVariable"] = tunnel_interface_clear_dont_fragment_variable
         __props__["tunnelInterfaceColor"] = tunnel_interface_color
         __props__["tunnelInterfaceColorRestrict"] = tunnel_interface_color_restrict
+        __props__["tunnelInterfaceColorRestrictVariable"] = tunnel_interface_color_restrict_variable
         __props__["tunnelInterfaceColorVariable"] = tunnel_interface_color_variable
         __props__["tunnelInterfaceControlConnections"] = tunnel_interface_control_connections
         __props__["tunnelInterfaceControlConnectionsVariable"] = tunnel_interface_control_connections_variable
@@ -7848,6 +7930,14 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
           - Default value: `false`
         """
         return pulumi.get(self, "ppp_authentication_protocol_pap")
+
+    @_builtins.property
+    @pulumi.getter(name="pppAuthenticationProtocolPapVariable")
+    def ppp_authentication_protocol_pap_variable(self) -> pulumi.Output[Optional[_builtins.str]]:
+        """
+        Variable name
+        """
+        return pulumi.get(self, "ppp_authentication_protocol_pap_variable")
 
     @_builtins.property
     @pulumi.getter(name="pppAuthenticationProtocolVariable")
@@ -8434,6 +8524,14 @@ class VpnInterfaceEthernetPppoeFeatureTemplate(pulumi.CustomResource):
           - Default value: `false`
         """
         return pulumi.get(self, "tunnel_interface_color_restrict")
+
+    @_builtins.property
+    @pulumi.getter(name="tunnelInterfaceColorRestrictVariable")
+    def tunnel_interface_color_restrict_variable(self) -> pulumi.Output[Optional[_builtins.str]]:
+        """
+        Variable name
+        """
+        return pulumi.get(self, "tunnel_interface_color_restrict_variable")
 
     @_builtins.property
     @pulumi.getter(name="tunnelInterfaceColorVariable")
