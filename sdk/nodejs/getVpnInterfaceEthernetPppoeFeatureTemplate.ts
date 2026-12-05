@@ -274,6 +274,10 @@ export interface GetVpnInterfaceEthernetPppoeFeatureTemplateResult {
     /**
      * Variable name
      */
+    readonly pppAuthenticationProtocolPapVariable: string;
+    /**
+     * Variable name
+     */
     readonly pppAuthenticationProtocolVariable: string;
     /**
      * Authenticate remote on incoming call only
@@ -547,6 +551,10 @@ export interface GetVpnInterfaceEthernetPppoeFeatureTemplateResult {
      * Restrict this TLOC behavior
      */
     readonly tunnelInterfaceColorRestrict: boolean;
+    /**
+     * Variable name
+     */
+    readonly tunnelInterfaceColorRestrictVariable: string;
     /**
      * Variable name
      */

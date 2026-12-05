@@ -904,6 +904,21 @@ public final class VpnInterfaceEthernetPppoeFeatureTemplateArgs extends com.pulu
      * Variable name
      * 
      */
+    @Import(name="pppAuthenticationProtocolPapVariable")
+    private @Nullable Output<String> pppAuthenticationProtocolPapVariable;
+
+    /**
+     * @return Variable name
+     * 
+     */
+    public Optional<Output<String>> pppAuthenticationProtocolPapVariable() {
+        return Optional.ofNullable(this.pppAuthenticationProtocolPapVariable);
+    }
+
+    /**
+     * Variable name
+     * 
+     */
     @Import(name="pppAuthenticationProtocolVariable")
     private @Nullable Output<String> pppAuthenticationProtocolVariable;
 
@@ -1992,6 +2007,21 @@ public final class VpnInterfaceEthernetPppoeFeatureTemplateArgs extends com.pulu
      * Variable name
      * 
      */
+    @Import(name="tunnelInterfaceColorRestrictVariable")
+    private @Nullable Output<String> tunnelInterfaceColorRestrictVariable;
+
+    /**
+     * @return Variable name
+     * 
+     */
+    public Optional<Output<String>> tunnelInterfaceColorRestrictVariable() {
+        return Optional.ofNullable(this.tunnelInterfaceColorRestrictVariable);
+    }
+
+    /**
+     * Variable name
+     * 
+     */
     @Import(name="tunnelInterfaceColorVariable")
     private @Nullable Output<String> tunnelInterfaceColorVariable;
 
@@ -2620,6 +2650,7 @@ public final class VpnInterfaceEthernetPppoeFeatureTemplateArgs extends com.pulu
         this.policers = $.policers;
         this.pppAuthenticationProtocol = $.pppAuthenticationProtocol;
         this.pppAuthenticationProtocolPap = $.pppAuthenticationProtocolPap;
+        this.pppAuthenticationProtocolPapVariable = $.pppAuthenticationProtocolPapVariable;
         this.pppAuthenticationProtocolVariable = $.pppAuthenticationProtocolVariable;
         this.pppAuthenticationType = $.pppAuthenticationType;
         this.pppMaximumPayload = $.pppMaximumPayload;
@@ -2688,6 +2719,7 @@ public final class VpnInterfaceEthernetPppoeFeatureTemplateArgs extends com.pulu
         this.tunnelInterfaceClearDontFragmentVariable = $.tunnelInterfaceClearDontFragmentVariable;
         this.tunnelInterfaceColor = $.tunnelInterfaceColor;
         this.tunnelInterfaceColorRestrict = $.tunnelInterfaceColorRestrict;
+        this.tunnelInterfaceColorRestrictVariable = $.tunnelInterfaceColorRestrictVariable;
         this.tunnelInterfaceColorVariable = $.tunnelInterfaceColorVariable;
         this.tunnelInterfaceControlConnections = $.tunnelInterfaceControlConnections;
         this.tunnelInterfaceControlConnectionsVariable = $.tunnelInterfaceControlConnectionsVariable;
@@ -3990,6 +4022,27 @@ public final class VpnInterfaceEthernetPppoeFeatureTemplateArgs extends com.pulu
          */
         public Builder pppAuthenticationProtocolPap(Boolean pppAuthenticationProtocolPap) {
             return pppAuthenticationProtocolPap(Output.of(pppAuthenticationProtocolPap));
+        }
+
+        /**
+         * @param pppAuthenticationProtocolPapVariable Variable name
+         * 
+         * @return builder
+         * 
+         */
+        public Builder pppAuthenticationProtocolPapVariable(@Nullable Output<String> pppAuthenticationProtocolPapVariable) {
+            $.pppAuthenticationProtocolPapVariable = pppAuthenticationProtocolPapVariable;
+            return this;
+        }
+
+        /**
+         * @param pppAuthenticationProtocolPapVariable Variable name
+         * 
+         * @return builder
+         * 
+         */
+        public Builder pppAuthenticationProtocolPapVariable(String pppAuthenticationProtocolPapVariable) {
+            return pppAuthenticationProtocolPapVariable(Output.of(pppAuthenticationProtocolPapVariable));
         }
 
         /**
@@ -5496,6 +5549,27 @@ public final class VpnInterfaceEthernetPppoeFeatureTemplateArgs extends com.pulu
          */
         public Builder tunnelInterfaceColorRestrict(Boolean tunnelInterfaceColorRestrict) {
             return tunnelInterfaceColorRestrict(Output.of(tunnelInterfaceColorRestrict));
+        }
+
+        /**
+         * @param tunnelInterfaceColorRestrictVariable Variable name
+         * 
+         * @return builder
+         * 
+         */
+        public Builder tunnelInterfaceColorRestrictVariable(@Nullable Output<String> tunnelInterfaceColorRestrictVariable) {
+            $.tunnelInterfaceColorRestrictVariable = tunnelInterfaceColorRestrictVariable;
+            return this;
+        }
+
+        /**
+         * @param tunnelInterfaceColorRestrictVariable Variable name
+         * 
+         * @return builder
+         * 
+         */
+        public Builder tunnelInterfaceColorRestrictVariable(String tunnelInterfaceColorRestrictVariable) {
+            return tunnelInterfaceColorRestrictVariable(Output.of(tunnelInterfaceColorRestrictVariable));
         }
 
         /**

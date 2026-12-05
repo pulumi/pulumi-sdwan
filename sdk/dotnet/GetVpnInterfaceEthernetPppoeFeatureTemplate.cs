@@ -356,6 +356,10 @@ namespace Pulumi.Sdwan
         /// <summary>
         /// Variable name
         /// </summary>
+        public readonly string PppAuthenticationProtocolPapVariable;
+        /// <summary>
+        /// Variable name
+        /// </summary>
         public readonly string PppAuthenticationProtocolVariable;
         /// <summary>
         /// Authenticate remote on incoming call only
@@ -632,6 +636,10 @@ namespace Pulumi.Sdwan
         /// <summary>
         /// Variable name
         /// </summary>
+        public readonly string TunnelInterfaceColorRestrictVariable;
+        /// <summary>
+        /// Variable name
+        /// </summary>
         public readonly string TunnelInterfaceColorVariable;
         /// <summary>
         /// Allow Control Connection
@@ -892,6 +900,8 @@ namespace Pulumi.Sdwan
 
             bool pppAuthenticationProtocolPap,
 
+            string pppAuthenticationProtocolPapVariable,
+
             string pppAuthenticationProtocolVariable,
 
             string pppAuthenticationType,
@@ -1030,6 +1040,8 @@ namespace Pulumi.Sdwan
 
             bool tunnelInterfaceColorRestrict,
 
+            string tunnelInterfaceColorRestrictVariable,
+
             string tunnelInterfaceColorVariable,
 
             bool tunnelInterfaceControlConnections,
@@ -1160,6 +1172,7 @@ namespace Pulumi.Sdwan
             Policers = policers;
             PppAuthenticationProtocol = pppAuthenticationProtocol;
             PppAuthenticationProtocolPap = pppAuthenticationProtocolPap;
+            PppAuthenticationProtocolPapVariable = pppAuthenticationProtocolPapVariable;
             PppAuthenticationProtocolVariable = pppAuthenticationProtocolVariable;
             PppAuthenticationType = pppAuthenticationType;
             PppMaximumPayload = pppMaximumPayload;
@@ -1229,6 +1242,7 @@ namespace Pulumi.Sdwan
             TunnelInterfaceClearDontFragmentVariable = tunnelInterfaceClearDontFragmentVariable;
             TunnelInterfaceColor = tunnelInterfaceColor;
             TunnelInterfaceColorRestrict = tunnelInterfaceColorRestrict;
+            TunnelInterfaceColorRestrictVariable = tunnelInterfaceColorRestrictVariable;
             TunnelInterfaceColorVariable = tunnelInterfaceColorVariable;
             TunnelInterfaceControlConnections = tunnelInterfaceControlConnections;
             TunnelInterfaceControlConnectionsVariable = tunnelInterfaceControlConnectionsVariable;

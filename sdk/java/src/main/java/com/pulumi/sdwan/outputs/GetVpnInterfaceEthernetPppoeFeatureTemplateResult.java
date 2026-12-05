@@ -301,6 +301,11 @@ public final class GetVpnInterfaceEthernetPppoeFeatureTemplateResult {
      * @return Variable name
      * 
      */
+    private String pppAuthenticationProtocolPapVariable;
+    /**
+     * @return Variable name
+     * 
+     */
     private String pppAuthenticationProtocolVariable;
     /**
      * @return Authenticate remote on incoming call only
@@ -642,6 +647,11 @@ public final class GetVpnInterfaceEthernetPppoeFeatureTemplateResult {
      * 
      */
     private Boolean tunnelInterfaceColorRestrict;
+    /**
+     * @return Variable name
+     * 
+     */
+    private String tunnelInterfaceColorRestrictVariable;
     /**
      * @return Variable name
      * 
@@ -1225,6 +1235,13 @@ public final class GetVpnInterfaceEthernetPppoeFeatureTemplateResult {
      * @return Variable name
      * 
      */
+    public String pppAuthenticationProtocolPapVariable() {
+        return this.pppAuthenticationProtocolPapVariable;
+    }
+    /**
+     * @return Variable name
+     * 
+     */
     public String pppAuthenticationProtocolVariable() {
         return this.pppAuthenticationProtocolVariable;
     }
@@ -1708,6 +1725,13 @@ public final class GetVpnInterfaceEthernetPppoeFeatureTemplateResult {
      * @return Variable name
      * 
      */
+    public String tunnelInterfaceColorRestrictVariable() {
+        return this.tunnelInterfaceColorRestrictVariable;
+    }
+    /**
+     * @return Variable name
+     * 
+     */
     public String tunnelInterfaceColorVariable() {
         return this.tunnelInterfaceColorVariable;
     }
@@ -2029,6 +2053,7 @@ public final class GetVpnInterfaceEthernetPppoeFeatureTemplateResult {
         private List<GetVpnInterfaceEthernetPppoeFeatureTemplatePolicer> policers;
         private String pppAuthenticationProtocol;
         private Boolean pppAuthenticationProtocolPap;
+        private String pppAuthenticationProtocolPapVariable;
         private String pppAuthenticationProtocolVariable;
         private String pppAuthenticationType;
         private Integer pppMaximumPayload;
@@ -2098,6 +2123,7 @@ public final class GetVpnInterfaceEthernetPppoeFeatureTemplateResult {
         private String tunnelInterfaceClearDontFragmentVariable;
         private String tunnelInterfaceColor;
         private Boolean tunnelInterfaceColorRestrict;
+        private String tunnelInterfaceColorRestrictVariable;
         private String tunnelInterfaceColorVariable;
         private Boolean tunnelInterfaceControlConnections;
         private String tunnelInterfaceControlConnectionsVariable;
@@ -2194,6 +2220,7 @@ public final class GetVpnInterfaceEthernetPppoeFeatureTemplateResult {
     	      this.policers = defaults.policers;
     	      this.pppAuthenticationProtocol = defaults.pppAuthenticationProtocol;
     	      this.pppAuthenticationProtocolPap = defaults.pppAuthenticationProtocolPap;
+    	      this.pppAuthenticationProtocolPapVariable = defaults.pppAuthenticationProtocolPapVariable;
     	      this.pppAuthenticationProtocolVariable = defaults.pppAuthenticationProtocolVariable;
     	      this.pppAuthenticationType = defaults.pppAuthenticationType;
     	      this.pppMaximumPayload = defaults.pppMaximumPayload;
@@ -2263,6 +2290,7 @@ public final class GetVpnInterfaceEthernetPppoeFeatureTemplateResult {
     	      this.tunnelInterfaceClearDontFragmentVariable = defaults.tunnelInterfaceClearDontFragmentVariable;
     	      this.tunnelInterfaceColor = defaults.tunnelInterfaceColor;
     	      this.tunnelInterfaceColorRestrict = defaults.tunnelInterfaceColorRestrict;
+    	      this.tunnelInterfaceColorRestrictVariable = defaults.tunnelInterfaceColorRestrictVariable;
     	      this.tunnelInterfaceColorVariable = defaults.tunnelInterfaceColorVariable;
     	      this.tunnelInterfaceControlConnections = defaults.tunnelInterfaceControlConnections;
     	      this.tunnelInterfaceControlConnectionsVariable = defaults.tunnelInterfaceControlConnectionsVariable;
@@ -2760,6 +2788,14 @@ public final class GetVpnInterfaceEthernetPppoeFeatureTemplateResult {
               throw new MissingRequiredPropertyException("GetVpnInterfaceEthernetPppoeFeatureTemplateResult", "pppAuthenticationProtocolPap");
             }
             this.pppAuthenticationProtocolPap = pppAuthenticationProtocolPap;
+            return this;
+        }
+        @CustomType.Setter
+        public Builder pppAuthenticationProtocolPapVariable(String pppAuthenticationProtocolPapVariable) {
+            if (pppAuthenticationProtocolPapVariable == null) {
+              throw new MissingRequiredPropertyException("GetVpnInterfaceEthernetPppoeFeatureTemplateResult", "pppAuthenticationProtocolPapVariable");
+            }
+            this.pppAuthenticationProtocolPapVariable = pppAuthenticationProtocolPapVariable;
             return this;
         }
         @CustomType.Setter
@@ -3318,6 +3354,14 @@ public final class GetVpnInterfaceEthernetPppoeFeatureTemplateResult {
             return this;
         }
         @CustomType.Setter
+        public Builder tunnelInterfaceColorRestrictVariable(String tunnelInterfaceColorRestrictVariable) {
+            if (tunnelInterfaceColorRestrictVariable == null) {
+              throw new MissingRequiredPropertyException("GetVpnInterfaceEthernetPppoeFeatureTemplateResult", "tunnelInterfaceColorRestrictVariable");
+            }
+            this.tunnelInterfaceColorRestrictVariable = tunnelInterfaceColorRestrictVariable;
+            return this;
+        }
+        @CustomType.Setter
         public Builder tunnelInterfaceColorVariable(String tunnelInterfaceColorVariable) {
             if (tunnelInterfaceColorVariable == null) {
               throw new MissingRequiredPropertyException("GetVpnInterfaceEthernetPppoeFeatureTemplateResult", "tunnelInterfaceColorVariable");
@@ -3680,6 +3724,7 @@ public final class GetVpnInterfaceEthernetPppoeFeatureTemplateResult {
             _resultValue.policers = policers;
             _resultValue.pppAuthenticationProtocol = pppAuthenticationProtocol;
             _resultValue.pppAuthenticationProtocolPap = pppAuthenticationProtocolPap;
+            _resultValue.pppAuthenticationProtocolPapVariable = pppAuthenticationProtocolPapVariable;
             _resultValue.pppAuthenticationProtocolVariable = pppAuthenticationProtocolVariable;
             _resultValue.pppAuthenticationType = pppAuthenticationType;
             _resultValue.pppMaximumPayload = pppMaximumPayload;
@@ -3749,6 +3794,7 @@ public final class GetVpnInterfaceEthernetPppoeFeatureTemplateResult {
             _resultValue.tunnelInterfaceClearDontFragmentVariable = tunnelInterfaceClearDontFragmentVariable;
             _resultValue.tunnelInterfaceColor = tunnelInterfaceColor;
             _resultValue.tunnelInterfaceColorRestrict = tunnelInterfaceColorRestrict;
+            _resultValue.tunnelInterfaceColorRestrictVariable = tunnelInterfaceColorRestrictVariable;
             _resultValue.tunnelInterfaceColorVariable = tunnelInterfaceColorVariable;
             _resultValue.tunnelInterfaceControlConnections = tunnelInterfaceControlConnections;
             _resultValue.tunnelInterfaceControlConnectionsVariable = tunnelInterfaceControlConnectionsVariable;

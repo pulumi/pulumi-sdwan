@@ -26069,7 +26069,7 @@ type ConfigurationGroupTopologyDeviceUnsupportedFeature struct {
 	// Parcel ID
 	ParcelId *string `pulumi:"parcelId"`
 	// Parcel type
-	//   - Choices: `wan/vpn/interface/gre`, `wan/vpn/interface/ethernet`, `wan/vpn/interface/cellular`, `wan/vpn/interface/ipsec`, `wan/vpn/interface/serial`, `route-policy`, `routing/bgp`, `routing/ospf`, `lan/vpn/interface/ethernet`, `lan/vpn/interface/svi`, `lan/vpn/interface/ipsec`, `lan/vpn`
+	//   - Choices: `wan/vpn/interface/gre`, `wan/vpn/interface/ethernet`, `wan/vpn/interface/cellular`, `wan/vpn/interface/dsl-ipoe`, `wan/vpn/interface/ipsec`, `wan/vpn/interface/serial`, `route-policy`, `routing/bgp`, `routing/ospf`, `lan/vpn/interface/ethernet`, `lan/vpn/interface/svi`, `lan/vpn/interface/ipsec`, `lan/vpn`
 	ParcelType *string `pulumi:"parcelType"`
 }
 
@@ -26088,7 +26088,7 @@ type ConfigurationGroupTopologyDeviceUnsupportedFeatureArgs struct {
 	// Parcel ID
 	ParcelId pulumi.StringPtrInput `pulumi:"parcelId"`
 	// Parcel type
-	//   - Choices: `wan/vpn/interface/gre`, `wan/vpn/interface/ethernet`, `wan/vpn/interface/cellular`, `wan/vpn/interface/ipsec`, `wan/vpn/interface/serial`, `route-policy`, `routing/bgp`, `routing/ospf`, `lan/vpn/interface/ethernet`, `lan/vpn/interface/svi`, `lan/vpn/interface/ipsec`, `lan/vpn`
+	//   - Choices: `wan/vpn/interface/gre`, `wan/vpn/interface/ethernet`, `wan/vpn/interface/cellular`, `wan/vpn/interface/dsl-ipoe`, `wan/vpn/interface/ipsec`, `wan/vpn/interface/serial`, `route-policy`, `routing/bgp`, `routing/ospf`, `lan/vpn/interface/ethernet`, `lan/vpn/interface/svi`, `lan/vpn/interface/ipsec`, `lan/vpn`
 	ParcelType pulumi.StringPtrInput `pulumi:"parcelType"`
 }
 
@@ -26149,7 +26149,7 @@ func (o ConfigurationGroupTopologyDeviceUnsupportedFeatureOutput) ParcelId() pul
 }
 
 // Parcel type
-//   - Choices: `wan/vpn/interface/gre`, `wan/vpn/interface/ethernet`, `wan/vpn/interface/cellular`, `wan/vpn/interface/ipsec`, `wan/vpn/interface/serial`, `route-policy`, `routing/bgp`, `routing/ospf`, `lan/vpn/interface/ethernet`, `lan/vpn/interface/svi`, `lan/vpn/interface/ipsec`, `lan/vpn`
+//   - Choices: `wan/vpn/interface/gre`, `wan/vpn/interface/ethernet`, `wan/vpn/interface/cellular`, `wan/vpn/interface/dsl-ipoe`, `wan/vpn/interface/ipsec`, `wan/vpn/interface/serial`, `route-policy`, `routing/bgp`, `routing/ospf`, `lan/vpn/interface/ethernet`, `lan/vpn/interface/svi`, `lan/vpn/interface/ipsec`, `lan/vpn`
 func (o ConfigurationGroupTopologyDeviceUnsupportedFeatureOutput) ParcelType() pulumi.StringPtrOutput {
 	return o.ApplyT(func(v ConfigurationGroupTopologyDeviceUnsupportedFeature) *string { return v.ParcelType }).(pulumi.StringPtrOutput)
 }
