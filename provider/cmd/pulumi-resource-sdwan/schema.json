@@ -6292,7 +6292,7 @@
                 },
                 "parcelType": {
                     "type": "string",
-                    "description": "Parcel type\n  - Choices: `wan/vpn/interface/gre`, `wan/vpn/interface/ethernet`, `wan/vpn/interface/cellular`, `wan/vpn/interface/ipsec`, `wan/vpn/interface/serial`, `route-policy`, `routing/bgp`, `routing/ospf`, `lan/vpn/interface/ethernet`, `lan/vpn/interface/svi`, `lan/vpn/interface/ipsec`, `lan/vpn`\n"
+                    "description": "Parcel type\n  - Choices: `wan/vpn/interface/gre`, `wan/vpn/interface/ethernet`, `wan/vpn/interface/cellular`, `wan/vpn/interface/dsl-ipoe`, `wan/vpn/interface/ipsec`, `wan/vpn/interface/serial`, `route-policy`, `routing/bgp`, `routing/ospf`, `lan/vpn/interface/ethernet`, `lan/vpn/interface/svi`, `lan/vpn/interface/ipsec`, `lan/vpn`\n"
                 }
             },
             "type": "object"
@@ -122805,6 +122805,10 @@
                     "type": "boolean",
                     "description": "PPP Authentication Protocol PAP\n  - Default value: \u003cspan pulumi-lang-nodejs=\"`false`\" pulumi-lang-dotnet=\"`False`\" pulumi-lang-go=\"`false`\" pulumi-lang-python=\"`false`\" pulumi-lang-yaml=\"`false`\" pulumi-lang-java=\"`false`\" pulumi-lang-hcl=\"`false`\"\u003e`false`\u003c/span\u003e"
                 },
+                "pppAuthenticationProtocolPapVariable": {
+                    "type": "string",
+                    "description": "Variable name"
+                },
                 "pppAuthenticationProtocolVariable": {
                     "type": "string",
                     "description": "Variable name"
@@ -123083,6 +123087,10 @@
                 "tunnelInterfaceColorRestrict": {
                     "type": "boolean",
                     "description": "Restrict this TLOC behavior\n  - Default value: \u003cspan pulumi-lang-nodejs=\"`false`\" pulumi-lang-dotnet=\"`False`\" pulumi-lang-go=\"`false`\" pulumi-lang-python=\"`false`\" pulumi-lang-yaml=\"`false`\" pulumi-lang-java=\"`false`\" pulumi-lang-hcl=\"`false`\"\u003e`false`\u003c/span\u003e"
+                },
+                "tunnelInterfaceColorRestrictVariable": {
+                    "type": "string",
+                    "description": "Variable name"
                 },
                 "tunnelInterfaceColorVariable": {
                     "type": "string",
@@ -123484,6 +123492,10 @@
                     "type": "boolean",
                     "description": "PPP Authentication Protocol PAP\n  - Default value: \u003cspan pulumi-lang-nodejs=\"`false`\" pulumi-lang-dotnet=\"`False`\" pulumi-lang-go=\"`false`\" pulumi-lang-python=\"`false`\" pulumi-lang-yaml=\"`false`\" pulumi-lang-java=\"`false`\" pulumi-lang-hcl=\"`false`\"\u003e`false`\u003c/span\u003e"
                 },
+                "pppAuthenticationProtocolPapVariable": {
+                    "type": "string",
+                    "description": "Variable name"
+                },
                 "pppAuthenticationProtocolVariable": {
                     "type": "string",
                     "description": "Variable name"
@@ -123758,6 +123770,10 @@
                 "tunnelInterfaceColorRestrict": {
                     "type": "boolean",
                     "description": "Restrict this TLOC behavior\n  - Default value: \u003cspan pulumi-lang-nodejs=\"`false`\" pulumi-lang-dotnet=\"`False`\" pulumi-lang-go=\"`false`\" pulumi-lang-python=\"`false`\" pulumi-lang-yaml=\"`false`\" pulumi-lang-java=\"`false`\" pulumi-lang-hcl=\"`false`\"\u003e`false`\u003c/span\u003e"
+                },
+                "tunnelInterfaceColorRestrictVariable": {
+                    "type": "string",
+                    "description": "Variable name"
                 },
                 "tunnelInterfaceColorVariable": {
                     "type": "string",
@@ -124154,6 +124170,10 @@
                         "type": "boolean",
                         "description": "PPP Authentication Protocol PAP\n  - Default value: \u003cspan pulumi-lang-nodejs=\"`false`\" pulumi-lang-dotnet=\"`False`\" pulumi-lang-go=\"`false`\" pulumi-lang-python=\"`false`\" pulumi-lang-yaml=\"`false`\" pulumi-lang-java=\"`false`\" pulumi-lang-hcl=\"`false`\"\u003e`false`\u003c/span\u003e"
                     },
+                    "pppAuthenticationProtocolPapVariable": {
+                        "type": "string",
+                        "description": "Variable name"
+                    },
                     "pppAuthenticationProtocolVariable": {
                         "type": "string",
                         "description": "Variable name"
@@ -124432,6 +124452,10 @@
                     "tunnelInterfaceColorRestrict": {
                         "type": "boolean",
                         "description": "Restrict this TLOC behavior\n  - Default value: \u003cspan pulumi-lang-nodejs=\"`false`\" pulumi-lang-dotnet=\"`False`\" pulumi-lang-go=\"`false`\" pulumi-lang-python=\"`false`\" pulumi-lang-yaml=\"`false`\" pulumi-lang-java=\"`false`\" pulumi-lang-hcl=\"`false`\"\u003e`false`\u003c/span\u003e"
+                    },
+                    "tunnelInterfaceColorRestrictVariable": {
+                        "type": "string",
+                        "description": "Variable name"
                     },
                     "tunnelInterfaceColorVariable": {
                         "type": "string",
@@ -165342,6 +165366,10 @@
                         "description": "PPP Authentication Protocol PAP\n",
                         "type": "boolean"
                     },
+                    "pppAuthenticationProtocolPapVariable": {
+                        "description": "Variable name\n",
+                        "type": "string"
+                    },
                     "pppAuthenticationProtocolVariable": {
                         "description": "Variable name\n",
                         "type": "string"
@@ -165621,6 +165649,10 @@
                         "description": "Restrict this TLOC behavior\n",
                         "type": "boolean"
                     },
+                    "tunnelInterfaceColorRestrictVariable": {
+                        "description": "Variable name\n",
+                        "type": "string"
+                    },
                     "tunnelInterfaceColorVariable": {
                         "description": "Variable name\n",
                         "type": "string"
@@ -165836,6 +165868,7 @@
                     "policers",
                     "pppAuthenticationProtocol",
                     "pppAuthenticationProtocolPap",
+                    "pppAuthenticationProtocolPapVariable",
                     "pppAuthenticationProtocolVariable",
                     "pppAuthenticationType",
                     "pppMaximumPayload",
@@ -165905,6 +165938,7 @@
                     "tunnelInterfaceClearDontFragmentVariable",
                     "tunnelInterfaceColor",
                     "tunnelInterfaceColorRestrict",
+                    "tunnelInterfaceColorRestrictVariable",
                     "tunnelInterfaceColorVariable",
                     "tunnelInterfaceControlConnections",
                     "tunnelInterfaceControlConnectionsVariable",
