@@ -160,8 +160,8 @@ def get_service_dual_router_ha_feature(feature_profile_id: Optional[_builtins.st
         redundancy_groups=pulumi.get(__ret__, 'redundancy_groups'),
         version=pulumi.get(__ret__, 'version'))
 def get_service_dual_router_ha_feature_output(feature_profile_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                              id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                              name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                              id: pulumi.Input[Optional[_builtins.str]] = None,
+                                              name: pulumi.Input[Optional[_builtins.str]] = None,
                                               opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetServiceDualRouterHaFeatureResult]:
     """
     This data source can read the Service Dual Router HA Feature.

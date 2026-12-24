@@ -1554,8 +1554,8 @@ def get_service_lan_vpn_interface_ethernet_feature(feature_profile_id: Optional[
         xconnect=pulumi.get(__ret__, 'xconnect'),
         xconnect_variable=pulumi.get(__ret__, 'xconnect_variable'))
 def get_service_lan_vpn_interface_ethernet_feature_output(feature_profile_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                          id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                          name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                          id: pulumi.Input[Optional[_builtins.str]] = None,
+                                                          name: pulumi.Input[Optional[_builtins.str]] = None,
                                                           service_lan_vpn_feature_id: pulumi.Input[Optional[_builtins.str]] = None,
                                                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetServiceLanVpnInterfaceEthernetFeatureResult]:
     """

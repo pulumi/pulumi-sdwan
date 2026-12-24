@@ -210,9 +210,9 @@ def get_network_hierarchy_node(id: Optional[_builtins.str] = None,
         parent_group=pulumi.get(__ret__, 'parent_group'),
         site_id=pulumi.get(__ret__, 'site_id'),
         type=pulumi.get(__ret__, 'type'))
-def get_network_hierarchy_node_output(id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                      name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                      site_id: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
+def get_network_hierarchy_node_output(id: pulumi.Input[Optional[_builtins.str]] = None,
+                                      name: pulumi.Input[Optional[_builtins.str]] = None,
+                                      site_id: pulumi.Input[Optional[_builtins.int]] = None,
                                       opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetNetworkHierarchyNodeResult]:
     """
     This data source can read a Network Hierarchy Node.

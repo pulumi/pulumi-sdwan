@@ -154,8 +154,8 @@ def get_policy_group(id: Optional[_builtins.str] = None,
         policy_versions=pulumi.get(__ret__, 'policy_versions'),
         solution=pulumi.get(__ret__, 'solution'),
         version=pulumi.get(__ret__, 'version'))
-def get_policy_group_output(id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_policy_group_output(id: pulumi.Input[Optional[_builtins.str]] = None,
+                            name: pulumi.Input[Optional[_builtins.str]] = None,
                             opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetPolicyGroupResult]:
     """
     This data source can read the Policy Group .

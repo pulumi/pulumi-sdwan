@@ -157,8 +157,8 @@ def get_policy_object_security_object_group(feature_profile_id: Optional[_builti
         sequence_ip_type=pulumi.get(__ret__, 'sequence_ip_type'),
         version=pulumi.get(__ret__, 'version'))
 def get_policy_object_security_object_group_output(feature_profile_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                   id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                   name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                   id: pulumi.Input[Optional[_builtins.str]] = None,
+                                                   name: pulumi.Input[Optional[_builtins.str]] = None,
                                                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetPolicyObjectSecurityObjectGroupResult]:
     """
     This data source can read the Policy Object Security Object Group Policy_object.

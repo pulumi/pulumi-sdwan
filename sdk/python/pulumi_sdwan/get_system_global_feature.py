@@ -835,8 +835,8 @@ def get_system_global_feature(feature_profile_id: Optional[_builtins.str] = None
         vty_line_logging=pulumi.get(__ret__, 'vty_line_logging'),
         vty_line_logging_variable=pulumi.get(__ret__, 'vty_line_logging_variable'))
 def get_system_global_feature_output(feature_profile_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                     id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                     name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                     id: pulumi.Input[Optional[_builtins.str]] = None,
+                                     name: pulumi.Input[Optional[_builtins.str]] = None,
                                      opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSystemGlobalFeatureResult]:
     """
     This data source can read the System Global Feature.

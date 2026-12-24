@@ -602,8 +602,8 @@ def get_service_routing_ospfv3_ipv6_feature(feature_profile_id: Optional[_builti
         spf_maximum_hold_time_variable=pulumi.get(__ret__, 'spf_maximum_hold_time_variable'),
         version=pulumi.get(__ret__, 'version'))
 def get_service_routing_ospfv3_ipv6_feature_output(feature_profile_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                   id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                   name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                   id: pulumi.Input[Optional[_builtins.str]] = None,
+                                                   name: pulumi.Input[Optional[_builtins.str]] = None,
                                                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetServiceRoutingOspfv3Ipv6FeatureResult]:
     """
     This data source can read the Service Routing OSPFv3 IPv6 Feature.

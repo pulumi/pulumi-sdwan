@@ -223,8 +223,8 @@ def get_policy_object_unified_tls_ssl_profile(feature_profile_id: Optional[_buil
         url_block_list_id=pulumi.get(__ret__, 'url_block_list_id'),
         version=pulumi.get(__ret__, 'version'))
 def get_policy_object_unified_tls_ssl_profile_output(feature_profile_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                     id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                     name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                     id: pulumi.Input[Optional[_builtins.str]] = None,
+                                                     name: pulumi.Input[Optional[_builtins.str]] = None,
                                                      opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetPolicyObjectUnifiedTlsSslProfileResult]:
     """
     This data source can read the Policy Object Unified TLS SSL Profile Policy_object.

@@ -2149,8 +2149,8 @@ def get_transport_wan_vpn_interface_dsl_ipoe_feature(feature_profile_id: Optiona
         vlan_id=pulumi.get(__ret__, 'vlan_id'),
         vlan_id_variable=pulumi.get(__ret__, 'vlan_id_variable'))
 def get_transport_wan_vpn_interface_dsl_ipoe_feature_output(feature_profile_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                            id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                            name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                            id: pulumi.Input[Optional[_builtins.str]] = None,
+                                                            name: pulumi.Input[Optional[_builtins.str]] = None,
                                                             transport_wan_vpn_feature_id: pulumi.Input[Optional[_builtins.str]] = None,
                                                             opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetTransportWanVpnInterfaceDslIpoeFeatureResult]:
     """

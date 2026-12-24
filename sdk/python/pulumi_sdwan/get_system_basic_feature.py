@@ -940,8 +940,8 @@ def get_system_basic_feature(feature_profile_id: Optional[_builtins.str] = None,
         transport_gateway_variable=pulumi.get(__ret__, 'transport_gateway_variable'),
         version=pulumi.get(__ret__, 'version'))
 def get_system_basic_feature_output(feature_profile_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                    id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                    name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                    id: pulumi.Input[Optional[_builtins.str]] = None,
+                                    name: pulumi.Input[Optional[_builtins.str]] = None,
                                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSystemBasicFeatureResult]:
     """
     This data source can read the System Basic Feature.
