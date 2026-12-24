@@ -147,8 +147,8 @@ def get_other_thousandeyes_feature(feature_profile_id: Optional[_builtins.str] =
         version=pulumi.get(__ret__, 'version'),
         virtual_applications=pulumi.get(__ret__, 'virtual_applications'))
 def get_other_thousandeyes_feature_output(feature_profile_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                          id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                          name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                          id: pulumi.Input[Optional[_builtins.str]] = None,
+                                          name: pulumi.Input[Optional[_builtins.str]] = None,
                                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetOtherThousandeyesFeatureResult]:
     """
     This data source can read the Other ThousandEyes Feature.

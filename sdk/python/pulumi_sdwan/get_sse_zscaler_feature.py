@@ -794,8 +794,8 @@ def get_sse_zscaler_feature(feature_profile_id: Optional[_builtins.str] = None,
         xff_forward_enabled=pulumi.get(__ret__, 'xff_forward_enabled'),
         xff_forward_enabled_variable=pulumi.get(__ret__, 'xff_forward_enabled_variable'))
 def get_sse_zscaler_feature_output(feature_profile_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                   id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                   name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                   id: pulumi.Input[Optional[_builtins.str]] = None,
+                                   name: pulumi.Input[Optional[_builtins.str]] = None,
                                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSseZscalerFeatureResult]:
     """
     This data source can read the SSE Zscaler Feature.

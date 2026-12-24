@@ -142,8 +142,8 @@ def get_network_hierarchy_nodes(expand_containers: Optional[_builtins.bool] = No
         names=pulumi.get(__ret__, 'names'),
         nodes=pulumi.get(__ret__, 'nodes'),
         resolved_sites=pulumi.get(__ret__, 'resolved_sites'))
-def get_network_hierarchy_nodes_output(expand_containers: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                                       names: pulumi.Input[Optional[Sequence[_builtins.str]]] = None,
+def get_network_hierarchy_nodes_output(expand_containers: pulumi.Input[Optional[_builtins.bool]] = None,
+                                       names: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
                                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetNetworkHierarchyNodesResult]:
     """
     This data source resolves a list of Network Hierarchy site, group and region names without requiring the hierarchy to be managed by this provider, in a single paginated read. `nodes` returns the UUID and type of every requested node, whatever its type, for consumers that reference a node itself (for example a scope). `resolved_sites` and `container_sites` expand groups and regions to the sites nested underneath them, at any depth, for consumers that need sites (for example topology targeting, where the Manager GUI sends the member sites and never the group's own UUID). Set `expand_containers` to `false` to return only `nodes`.

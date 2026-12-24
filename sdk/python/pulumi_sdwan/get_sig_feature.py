@@ -550,8 +550,8 @@ def get_sig_feature(feature_profile_id: Optional[_builtins.str] = None,
         zscaler_secondary_data_center=pulumi.get(__ret__, 'zscaler_secondary_data_center'),
         zscaler_secondary_data_center_variable=pulumi.get(__ret__, 'zscaler_secondary_data_center_variable'))
 def get_sig_feature_output(feature_profile_id: pulumi.Input[Optional[_builtins.str]] = None,
-                           id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                           name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                           id: pulumi.Input[Optional[_builtins.str]] = None,
+                           name: pulumi.Input[Optional[_builtins.str]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSigFeatureResult]:
     """
     This data source can read the SIG (Secure Internet Gateway) Feature.

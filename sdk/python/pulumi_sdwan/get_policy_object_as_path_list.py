@@ -160,8 +160,8 @@ def get_policy_object_as_path_list(feature_profile_id: Optional[_builtins.str] =
         name=pulumi.get(__ret__, 'name'),
         version=pulumi.get(__ret__, 'version'))
 def get_policy_object_as_path_list_output(feature_profile_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                          id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                          name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                          id: pulumi.Input[Optional[_builtins.str]] = None,
+                                          name: pulumi.Input[Optional[_builtins.str]] = None,
                                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetPolicyObjectAsPathListResult]:
     """
     This data source can read the Policy Object AS Path List Policy_object.

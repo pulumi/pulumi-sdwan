@@ -144,8 +144,8 @@ def get_policy_object_security_data_ipv6_prefix_list(feature_profile_id: Optiona
         name=pulumi.get(__ret__, 'name'),
         version=pulumi.get(__ret__, 'version'))
 def get_policy_object_security_data_ipv6_prefix_list_output(feature_profile_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                            id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                            name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                            id: pulumi.Input[Optional[_builtins.str]] = None,
+                                                            name: pulumi.Input[Optional[_builtins.str]] = None,
                                                             opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetPolicyObjectSecurityDataIpv6PrefixListResult]:
     """
     This data source can read the Policy Object Security Data IPv6 Prefix List Policy_object.
